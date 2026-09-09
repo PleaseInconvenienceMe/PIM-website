@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Featured in – Please Inconvenience Me</title>
+  <meta name="description" content="Press coverage, interviews and mentions of PIM, plus a press kit with the icon, screenshots and a short description." />
+  <link rel="canonical" href="https://pleaseinconvenienceme.com/press.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Please Inconvenience Me" />
+  <meta property="og:title" content="Featured in – Please Inconvenience Me" />
+  <meta property="og:description" content="Press coverage, interviews and mentions of PIM, plus a press kit with the icon, screenshots and a short description." />
+  <meta property="og:url" content="https://pleaseinconvenienceme.com/press.html" />
+  <meta property="og:image" content="https://pleaseinconvenienceme.com/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="PIM – You don't need more willpower. You need more inconvenience." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Featured in – Please Inconvenience Me" />
+  <meta name="twitter:description" content="Press coverage, interviews and mentions of PIM, plus a press kit with the icon, screenshots and a short description." />
+  <meta name="twitter:image" content="https://pleaseinconvenienceme.com/og-image.png" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Inter:wght@300;400;500;600;700&family=Josefin+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --primary: #1A6E8E;
+      --primary-light: #2a8fb5;
+      --primary-dark: #0f4a61;
+      --accent: #e8f4f8;
+      --bg: #f7fafb;
+      --white: #ffffff;
+      --text: #0f2027;
+      --text-muted: #4a6572;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--white);
+      color: var(--text);
+      overflow-x: hidden;
+    }
+
+    /* ─── PAGE HEADER ─── */
+    .page-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 48px;
+      border-bottom: 1px solid rgba(26,110,142,0.08);
+    }
+
+    .page-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+
+    .page-logo-img {
+      height: 32px;
+      width: auto;
+    }
+
+    .page-logo-text {
+      font-family: 'Josefin Sans', sans-serif;
+      font-weight: 700;
+      font-size: 1.2rem;
+      color: var(--primary);
+      letter-spacing: 0.08em;
+    }
+
+    .page-cta {
+      background: var(--primary);
+      color: white;
+      padding: 10px 22px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .page-cta:hover { background: var(--primary-light); transform: translateY(-1px); }
+
+    /* ─── ARTICLE ─── */
+    article {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 80px 24px 100px;
+    }
+
+    .article-eyebrow {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--primary);
+      margin-bottom: 20px;
+    }
+
+    .article-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.5rem, 6vw, 4rem);
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.1;
+      margin-bottom: 48px;
+    }
+
+    article p {
+      font-size: 1.15rem;
+      line-height: 1.75;
+      color: var(--text);
+      margin-bottom: 24px;
+    }
+
+    article p a {
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    /* ─── PRESS ─── */
+    .press-card {
+      display: block;
+      border: 1px solid rgba(26,110,142,0.08);
+      border-radius: 16px;
+      padding: 28px 32px;
+      background: var(--white);
+      box-shadow: 0 1px 3px rgba(15,32,39,0.08), 0 12px 32px rgba(15,32,39,0.14);
+      text-decoration: none;
+      color: var(--text);
+      margin-bottom: 20px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .press-card:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(26,110,142,0.12); }
+    .press-kind { display: block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--primary); margin-bottom: 10px; }
+    .press-headline { font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 700; line-height: 1.3; margin-bottom: 12px; }
+    .press-card p { font-size: 1rem; line-height: 1.6; color: var(--text-muted); margin-bottom: 14px; }
+    .press-meta { font-size: 0.85rem; color: var(--text-muted); }
+    .press-meta strong { color: var(--text); font-weight: 600; }
+    .press-read { display: inline-block; margin-top: 14px; font-weight: 600; color: var(--primary); }
+    article h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem;
+      font-weight: 700;
+      margin: 64px 0 20px;
+      line-height: 1.2;
+    }
+    .facts { list-style: none; margin: 0 0 32px; }
+    .facts li { padding: 12px 0; border-top: 1px solid rgba(26,110,142,0.12); font-size: 1.05rem; line-height: 1.5; }
+    .facts li:last-child { border-bottom: 1px solid rgba(26,110,142,0.12); }
+    .facts li strong { color: var(--primary); font-weight: 600; display: inline-block; min-width: 120px; }
+    .downloads { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 16px; margin: 0 0 32px; }
+    .downloads a { display: block; text-decoration: none; color: var(--text); font-size: 0.85rem; line-height: 1.4; text-align: center; }
+    .downloads img { width: 100%; height: 150px; object-fit: contain; background: var(--bg); border: 1px solid rgba(26,110,142,0.12); border-radius: 12px; padding: 12px; margin-bottom: 8px; transition: transform 0.2s; }
+    .downloads a:hover img { transform: translateY(-2px); }
+    .downloads small { display: block; color: var(--text-muted); }
+    .boilerplate { background: var(--bg); border-radius: 16px; padding: 24px 28px; border: 1px solid rgba(26,110,142,0.12); }
+    .boilerplate p { font-size: 1.05rem; margin-bottom: 0; }
+
+    /* ─── FOOTER ─── */
+    footer {
+      background: var(--text);
+      color: rgba(255,255,255,0.5);
+      text-align: center;
+      padding: 32px 24px;
+      font-size: 0.85rem;
+    }
+
+    footer a { color: rgba(255,255,255,0.88); text-decoration: none; }
+    footer a:hover { color: white; }
+    .footer-links { display: flex; flex-wrap: wrap; justify-content: center;
+                    gap: 6px 18px; }
+    .footer-contact { color: rgba(255,255,255,0.88); }
+    .footer-legal { margin-top: 14px; opacity: 0.7; font-size: 0.8rem; }
+
+    @media (max-width: 600px) {
+      .page-header { padding: 18px 24px; }
+      article { padding: 56px 24px 80px; }
+    }
+  </style>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "35da5de91ae241a180ee8f3052ffc3c9"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="page-header">
+    <a href="/" class="page-logo">
+      <img src="favicon.png" alt="" class="page-logo-img" />
+      <span class="page-logo-text">PIM</span>
+    </a>
+    <a href="/#install" class="page-cta">Get the App</a>
+  </header>
+
+  <!-- ARTICLE -->
+  <article>
+    <span class="article-eyebrow">Press</span>
+    <h1 class="article-title">Featured in</h1>
+
+    <a class="press-card" href="https://www.stgeorgeutah.com/news/please-inconvenience-me-st-george-woman-creates-app-to-curb-endless-scrolling/article_3aae06a9-948a-457e-8456-8ebf260e25c0.html" target="_blank" rel="noopener">
+      <span class="press-kind">Article</span>
+      <span class="press-headline">St. George woman creates app to curb endless scrolling</span>
+      <p>A profile of how PIM came about and how the app&rsquo;s tasks and timers work in practice.</p>
+      <span class="press-meta"><strong>St. George News</strong> &middot; September 9, 2026</span>
+    </a>
+
+    <h2>Want to cover PIM?</h2>
+    <p>Journalists, podcasters and YouTubers are welcome. I&rsquo;m happy to do interviews, answer questions, or provide a review copy. Email <a href="mailto:hello@pleaseinconvenienceme.com">hello@pleaseinconvenienceme.com</a>.</p>
+
+    <h2>Press kit</h2>
+    <p>The short version, and files you can use as-is.</p>
+
+    <ul class="facts">
+      <li><strong>What it is</strong> A simple app blocker that uses friction instead of lockouts</li>
+      <li><strong>Price</strong> Free for 7 days, then a one-time purchase of $14.99. No subscriptions.</li>
+      <li><strong>Privacy</strong> No ads, no tracking, no accounts. Nothing leaves the phone.</li>
+    </ul>
+
+    <div class="downloads">
+      <a href="press/pim-icon-1024.png" download><img src="press/pim-icon-1024.png" alt="PIM app icon" />App icon<small>PNG, 1024&times;1024</small></a>
+      <a href="press/pim-screenshot-welcome.png" download><img src="press/pim-screenshot-welcome.png" alt="PIM welcome screen" />Welcome screen<small>PNG, 1080&times;2400</small></a>
+      <a href="press/pim-screenshot-math-task.png" download><img src="press/pim-screenshot-math-task.png" alt="PIM math task" />Math task<small>PNG, 1080&times;2400</small></a>
+      <a href="press/pim-screenshot-countdown.png" download><img src="press/pim-screenshot-countdown.png" alt="PIM countdown before an app opens" />Countdown<small>PNG, 1080&times;2400</small></a>
+      <a href="press/pim-share-image.png" download><img src="press/pim-share-image.png" alt="PIM share image" />Share image<small>PNG, 1200&times;630</small></a>
+    </div>
+
+    <div class="boilerplate">
+      <p>PIM (Please Inconvenience Me) is an app blocker for Android and iPhone that works through friction instead of lockouts. Before opening an app you&rsquo;ve restricted, you do a small task &mdash; a math problem, some typing, a tapping exercise &mdash; which gives your conscious mind a moment to catch up with the reflex. It&rsquo;s a one-time purchase with no ads, no tracking and no accounts, made by one person in St. George, Utah.</p>
+    </div>
+  </article>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-links">
+      <a href="/">Home</a>
+      <a href="/story.html">Why PIM?</a>
+      <a href="/press.html">Featured in</a>
+      <span class="footer-contact">Contact: <a href="mailto:hello@pleaseinconvenienceme.com">hello@pleaseinconvenienceme.com</a></span>
+    </div>
+    <p class="footer-legal">&copy; 2026 Please Inconvenience Me</p>
+  </footer>
+
+</body>
+</html>

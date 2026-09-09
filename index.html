@@ -250,7 +250,7 @@
       background: var(--white);
       border-radius: 20px;
       padding: 36px 28px;
-      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+      box-shadow: 0 1px 3px rgba(15,32,39,0.08), 0 12px 32px rgba(15,32,39,0.14);
       border: 1px solid rgba(26,110,142,0.08);
       transition: transform 0.2s, box-shadow 0.2s;
     }
@@ -431,7 +431,7 @@
     /* ─── TESTIMONIALS ─── */
     .testimonials {
       padding: 100px 24px;
-      background: var(--white);
+      background: var(--bg);
     }
 
     .testimonials-grid {
@@ -444,11 +444,11 @@
     }
 
     .testimonial {
-      background: var(--bg);
+      background: var(--white);
       border-radius: 20px;
       padding: 36px 32px;
+      box-shadow: 0 1px 3px rgba(15,32,39,0.08), 0 12px 32px rgba(15,32,39,0.14);
       border: 1px solid rgba(26,110,142,0.08);
-      border-left: 4px solid var(--primary);
       margin: 0;
     }
 
@@ -465,6 +465,8 @@
       font-weight: 600;
       color: var(--text-muted);
     }
+
+    .testimonial cite a { color: var(--primary); text-decoration: none; }
 
     .cta-banner {
       padding: 100px 24px;
@@ -699,6 +701,10 @@
         <p>&ldquo;Best tool to make me stop &amp; think: do I really want to watch this &mdash; what for? More productive. Thankful.&rdquo;</p>
         <cite>Google Play review</cite>
       </blockquote>
+      <blockquote class="testimonial reveal">
+        <p>&ldquo;St. George woman creates app to curb endless scrolling&rdquo;</p>
+        <cite><a href="https://www.stgeorgeutah.com/news/please-inconvenience-me-st-george-woman-creates-app-to-curb-endless-scrolling/article_3aae06a9-948a-457e-8456-8ebf260e25c0.html" target="_blank" rel="noopener">St. George News</a>, September 2026</cite>
+      </blockquote>
     </div>
   </section>
 
@@ -739,6 +745,7 @@
     <div class="footer-links">
       <a href="/">Home</a>
       <a href="/story.html">Why PIM?</a>
+      <a href="/press.html">Featured in</a>
       <span class="footer-contact">Contact: <a href="mailto:hello@pleaseinconvenienceme.com">hello@pleaseinconvenienceme.com</a></span>
     </div>
     <p class="footer-legal">&copy; 2026 Please Inconvenience Me</p>
