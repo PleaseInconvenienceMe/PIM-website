@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  {%- assign summary = page.description -%}
+  {%- unless summary -%}{%- assign summary = page.excerpt | strip_html | normalize_whitespace | truncatewords: 30 -%}{%- endunless -%}
+  {%- assign share_image = page.image | default: "/og-image.png" -%}
+  {%- assign share_alt = page.image_alt | default: "PIM – You don't need more willpower. You need more inconvenience." %}
+  <title>{{ page.title | escape }} – Please Inconvenience Me</title>
+  <meta name="description" content="{{ summary | escape_once }}" />
+  <link rel="canonical" href="{{ page.url | absolute_url }}" />
+  <meta property="og:type" content="{% if page.date %}article{% else %}website{% endif %}" />
+  <meta property="og:site_name" content="Please Inconvenience Me" />
+  <meta property="og:title" content="{{ page.title | escape }} – Please Inconvenience Me" />
+  <meta property="og:description" content="{{ summary | escape_once }}" />
+  <meta property="og:url" content="{{ page.url | absolute_url }}" />
+  <meta property="og:image" content="{{ share_image | absolute_url }}" />
+  <meta property="og:image:alt" content="{{ share_alt | escape }}" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="alternate" type="application/atom+xml" title="Please Inconvenience Me Blog" href="/blog/feed.xml" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Inter:wght@300;400;500;600;700&family=Josefin+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/blog/blog.css" />
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "35da5de91ae241a180ee8f3052ffc3c9"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="page-header">
+    <a href="/" class="page-logo">
+      <img src="/favicon.png" alt="" class="page-logo-img" />
+      <span class="page-logo-text">PIM</span>
+    </a>
+    <a href="/#install" class="page-cta">Get the App</a>
+  </header>
+
+{{ content }}
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-cols">
+        <div>
+          <p class="footer-head">About</p>
+          <a href="/">Home</a>
+          <a href="/blog/why-pim/">Why PIM?</a>
+          <a href="/blog/">Blog</a>
+        </div>
+        <div>
+          <p class="footer-head">Apps</p>
+          <a href="https://play.google.com/store/apps/details?id=com.pleaseinconvenienceme.pim">PIM for Android</a>
+          <a href="https://apps.apple.com/us/app/pim-please-inconvenience-me/id6761953470">PIM for iPhone</a>
+          <a href="/opensource.html">Open source version</a>
+        </div>
+        <div>
+          <p class="footer-head">Connect</p>
+          <a href="/press.html">Featured in</a>
+          <a href="/support.html">Support PIM</a>
+          <a href="mailto:hello@pleaseinconvenienceme.com">hello@pleaseinconvenienceme.com</a>
+        </div>
+      </div>
+      <div class="footer-end">
+        <span class="footer-logo">PIM</span>
+        <span>&copy; 2026 Please Inconvenience Me</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -4,213 +4,30 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Why PIM? – Please Inconvenience Me</title>
-  <meta name="description" content="Why I built PIM — a friction-based app blocker that uses cognitive tasks instead of strict locking." />
-  <link rel="canonical" href="https://pleaseinconvenienceme.com/story.html" />
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Please Inconvenience Me" />
-  <meta property="og:title" content="Why PIM? – Please Inconvenience Me" />
-  <meta property="og:description" content="Why I built PIM — a friction-based app blocker that uses cognitive tasks instead of strict locking." />
-  <meta property="og:url" content="https://pleaseinconvenienceme.com/story.html" />
-  <meta property="og:image" content="https://pleaseinconvenienceme.com/og-image.png" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="PIM – You don't need more willpower. You need more inconvenience." />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Why PIM? – Please Inconvenience Me" />
-  <meta name="twitter:description" content="Why I built PIM — a friction-based app blocker that uses cognitive tasks instead of strict locking." />
-  <meta name="twitter:image" content="https://pleaseinconvenienceme.com/og-image.png" />
-  <link rel="icon" type="image/png" href="favicon.png" />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Inter:wght@300;400;500;600;700&family=Josefin+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="canonical" href="https://pleaseinconvenienceme.com/blog/why-pim/" />
+  <meta http-equiv="refresh" content="0; url=/blog/why-pim/" />
   <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      --primary: #1A6E8E;
-      --primary-light: #2a8fb5;
-      --primary-dark: #0f4a61;
-      --accent: #e8f4f8;
-      --bg: #f7fafb;
-      --white: #ffffff;
-      --text: #0f2027;
-      --text-muted: #4a6572;
-    }
-
-    html { scroll-behavior: smooth; }
-
     body {
-      font-family: 'Inter', sans-serif;
-      background: var(--white);
-      color: var(--text);
-      overflow-x: hidden;
-    }
-
-    /* ─── PAGE HEADER ─── */
-    .page-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 24px 48px;
-      border-bottom: 1px solid rgba(26,110,142,0.08);
-    }
-
-    .page-logo {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: #f7fafb;
+      color: #4a6572;
       display: flex;
       align-items: center;
-      gap: 10px;
-      text-decoration: none;
-    }
-
-    .page-logo-img {
-      height: 32px;
-      width: auto;
-    }
-
-    .page-logo-text {
-      font-family: 'Josefin Sans', sans-serif;
-      font-weight: 700;
-      font-size: 1.2rem;
-      color: var(--primary);
-      letter-spacing: 0.08em;
-    }
-
-    .page-cta {
-      background: var(--primary);
-      color: white;
-      padding: 10px 22px;
-      border-radius: 50px;
-      text-decoration: none;
-      font-size: 0.9rem;
-      font-weight: 600;
-      transition: background 0.2s, transform 0.2s;
-    }
-
-    .page-cta:hover { background: var(--primary-light); transform: translateY(-1px); }
-
-    /* ─── ARTICLE ─── */
-    article {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 80px 24px 100px;
-    }
-
-    .article-eyebrow {
-      display: inline-block;
-      font-size: 0.8rem;
-      font-weight: 600;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      color: var(--primary);
-      margin-bottom: 20px;
-    }
-
-    .article-title {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(2.5rem, 6vw, 4rem);
-      font-weight: 700;
-      color: var(--text);
-      line-height: 1.1;
-      margin-bottom: 48px;
-    }
-
-    article p {
-      font-size: 1.15rem;
-      line-height: 1.75;
-      color: var(--text);
-      margin-bottom: 24px;
-    }
-
-    article p a {
-      color: var(--primary);
-      font-weight: 600;
-    }
-
-    /* ─── FOOTER ─── */
-    footer {
-      background: var(--text);
-      color: rgba(255,255,255,0.5);
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
       text-align: center;
-      padding: 32px 24px;
-      font-size: 0.85rem;
+      padding: 24px;
+      line-height: 1.7;
     }
-
-    footer a { color: rgba(255,255,255,0.88); text-decoration: none; }
-    footer a:hover { color: white; }
-    .footer-links { display: flex; flex-wrap: wrap; justify-content: center;
-                    gap: 6px 18px; }
-    .footer-contact { color: rgba(255,255,255,0.88); }
-    .footer-legal { margin-top: 14px; opacity: 0.7; font-size: 0.8rem; }
-
-    @media (max-width: 600px) {
-      .page-header { padding: 18px 24px; }
-      article { padding: 56px 24px 80px; }
-    }
+    a { color: #1A6E8E; }
   </style>
-  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "35da5de91ae241a180ee8f3052ffc3c9"}'></script><!-- End Cloudflare Web Analytics -->
 </head>
 <body>
-
-  <!-- HEADER -->
-  <header class="page-header">
-    <a href="/" class="page-logo">
-      <img src="favicon.png" alt="" class="page-logo-img" />
-      <span class="page-logo-text">PIM</span>
-    </a>
-    <a href="/#install" class="page-cta">Get the App</a>
-  </header>
-
-  <!-- ARTICLE -->
-  <article>
-    <p class="article-eyebrow">A note from the developer</p>
-    <h1 class="article-title">Why PIM</h1>
-
-    <p>The idea of PIM was born a few years ago. I was on YouTube to find a recipe. The plan was to get it, and immediately start making dinner.</p>
-
-    <p>45 minutes later, I &ldquo;woke up&rdquo; from the screen trance. Dinner wasn&rsquo;t started and I didn&rsquo;t even get the recipe. I had gotten hooked on YouTube Shorts — they grabbed me as soon as I got on YouTube. I watched one after another, going down the rabbit hole, and doomscrolling my life away. And forgot completely what I was planning on doing.</p>
-
-    <p>I&rsquo;m embarrassed to say that this wasn&rsquo;t a rare occurrence. As a matter of fact, it happened a lot, and I knew that the same thing was happening for my friends as well. And scrolling through phones for most of the day was the default behavior for a lot of people.</p>
-
-    <p>So — this is normal for today&rsquo;s world. Yet it&rsquo;s also deeply broken.</p>
-
-    <p>It&rsquo;s not a problem of willpower. It&rsquo;s a problem with the systems themselves, which only make money when they&rsquo;re capturing our attention, and draining our time and lives.</p>
-
-    <p>Tens of thousands of designers, programmers, and scientists at big tech companies work on apps like YouTube, Instagram and TikTok. Their goal is to make the apps as addictive as possible, and as difficult as possible for you to break away from.</p>
-
-    <p>Web pages used to have a &ldquo;more&rdquo; button at the bottom. You had to tap it to see the next page. That tiny little inconvenience — tapping a button — was designed away in 2006. Why? Because every tap was a decision point, and many users didn&rsquo;t bother.</p>
-
-    <p>Now most apps have &ldquo;infinite scroll&rdquo; — the content auto-loads when you reach the bottom. No decision, no tap, no clicking &ldquo;more&rdquo;. The result: far more hours spent on phones.</p>
-
-    <p>I&rsquo;ve tried out a lot of app blockers and focus apps. Most of them were very complex, with complicated schedules, gamification, &ldquo;streaks&rdquo;, avatars, rewards, etc. And also an onboarding process that could take 5 minutes, and ask you lots of intrusive questions about your life.</p>
-
-    <p>Not to mention the often very high prices, with confusing subscription tiers and hidden costs.</p>
-
-    <p>My vision was this — to reintroduce inconvenience. That little inconvenience of tapping the &ldquo;more&rdquo; button, which helped prevent people from wasting their lives on phones? I wanted to recreate that, in a way that works for people, and doesn&rsquo;t feel like a punishment.</p>
-
-    <p>So instead of strict app blockers (often quickly uninstalled), I created an &ldquo;inconvenience&rdquo; system. PIM — Please Inconvenience Me. The inconveniences are tasks that you do on your phone, like math problems, typing something, or screen tapping tasks.</p>
-
-    <p>They&rsquo;re meant as a speed bump. After you restrict Instagram with PIM, you can&rsquo;t just open it. Instead, you need to actually do some work first. You can make the tasks as easy or hard as you want, and customize them however works for you.</p>
-
-    <p>It&rsquo;s not a punishment. Instead, it&rsquo;s some friction. PIM gives you a moment to reflect, and makes you do an inconvenient task. Your conscious mind then has a chance to wake up, and overpower the reflex that wants the easy dopamine hit of the addictive app.</p>
-
-    <p>PIM started as a personal project. Within a few days my YouTube time had dropped dramatically, and I was using my phone deliberately again, not just from habit.</p>
-
-    <p>I realized that PIM could work for a lot of people. When a friend told me she just didn&rsquo;t ever want to do math problems, I added more task types. I made it very customizable, because only <em>you</em> know what type of inconvenience works for you.</p>
-
-    <p>If any of this resonates, you can try PIM free for 7 days on <a href="https://play.google.com/store/apps/details?id=com.pleaseinconvenienceme.pim">Google Play</a> or the <a href="https://apps.apple.com/us/app/pim-please-inconvenience-me/id6761953470">App Store</a>. It&rsquo;s a one-time purchase, with no tracking, no ads, and no accounts.</p>
-
-    <p>On Android, PIM is also free and open source, with every feature unlocked. You can download it straight from the <a href="/opensource.html">open source page</a>, or get it from F-Droid.</p>
-  </article>
-
-  <!-- FOOTER -->
-  <footer>
-    <div class="footer-links">
-      <a href="/">Home</a>
-      <a href="/story.html">Why PIM?</a>
-      <a href="/press.html">Featured in</a>
-      <a href="/support.html">Support PIM</a>
-      <span class="footer-contact">Contact: <a href="mailto:hello@pleaseinconvenienceme.com">hello@pleaseinconvenienceme.com</a></span>
-    </div>
-    <p class="footer-legal">&copy; 2026 Please Inconvenience Me</p>
-  </footer>
-
+  <p>
+    This page has moved.<br />
+    Taking you to the <a href="/blog/why-pim/">Why PIM story</a>&hellip;
+  </p>
 </body>
 </html>

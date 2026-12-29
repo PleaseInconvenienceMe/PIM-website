@@ -1,0 +1,23 @@
+---
+layout: default
+title: Blog
+description: Posts about PIM, screen time, and why a little inconvenience helps.
+---
+  <article class="post-list">
+    <h1 class="article-title">Blog</h1>
+    {%- for post in site.posts %}
+    <a class="post-row{% unless post.image %} no-pic{% endunless %}" href="{{ post.url }}">
+      {%- if post.image %}
+      <img class="post-pic" src="{{ post.image }}" alt="{{ post.image_alt | escape }}" />
+      {%- endif %}
+      <div>
+        <p class="post-date">{{ post.date | date: "%B %-d, %Y" }}</p>
+        <h2>{{ post.title | escape }}</h2>
+        <p class="post-lines">{{ post.excerpt | strip_html | normalize_whitespace | truncatewords: 35 }}</p>
+        <span class="post-more">Read more</span>
+      </div>
+    </a>
+    {%- else %}
+    <p>No posts yet.</p>
+    {%- endfor %}
+  </article>
