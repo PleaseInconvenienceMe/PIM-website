@@ -1,263 +1,39 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Open source version – Please Inconvenience Me</title>
-  <meta name="description" content="The free, open source build of PIM for Android — every feature unlocked, no trial. Download the APK or build it from the GPL-3.0 source." />
-  <link rel="canonical" href="https://pleaseinconvenienceme.com/opensource.html" />
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Please Inconvenience Me" />
-  <meta property="og:title" content="Open source version – Please Inconvenience Me" />
-  <meta property="og:description" content="The free, open source build of PIM for Android — every feature unlocked, no trial. Download the APK or build it from the GPL-3.0 source." />
-  <meta property="og:url" content="https://pleaseinconvenienceme.com/opensource.html" />
-  <meta property="og:image" content="https://pleaseinconvenienceme.com/og-image.png" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="PIM – You don't need more willpower. You need more inconvenience." />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Open source version – Please Inconvenience Me" />
-  <meta name="twitter:description" content="The free, open source build of PIM for Android — every feature unlocked, no trial. Download the APK or build it from the GPL-3.0 source." />
-  <meta name="twitter:image" content="https://pleaseinconvenienceme.com/og-image.png" />
-  <link rel="icon" type="image/png" href="favicon.png" />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Inter:wght@300;400;500;600;700&family=Josefin+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+---
+layout: default
+title: Open source version
+description: "PIM is free on Android, if you don’t mind installing it yourself. Here’s how to download the open source version and set it up."
+permalink: /opensource.html
+hide_get_app: true
+---
+  <article class="post">
+    <h1 class="article-title">PIM is free on Android, if you don’t mind installing it yourself</h1>
 
-    :root {
-      --primary: #1A6E8E;
-      --primary-light: #2a8fb5;
-      --primary-dark: #0f4a61;
-      --bg: #f7fafb;
-      --white: #ffffff;
-      --text: #0f2027;
-      --text-muted: #4a6572;
-    }
+    <p>You can buy PIM on <a href="https://play.google.com/store/apps/details?id=com.pleaseinconvenienceme.pim">Google Play</a>, or you can download it here for free. It’s the same app. The code is public too, so anyone can see exactly what it does.</p>
 
-    body {
-      font-family: 'Inter', sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-    }
+    <p>It takes a few extra steps, because it doesn’t come from the Play Store. This is only for Android. If you have an iPhone, PIM is on the <a href="https://apps.apple.com/us/app/pim-please-inconvenience-me/id6761953470">App Store</a>.</p>
 
-    nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 18px 48px;
-      background: rgba(255,255,255,0.85);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid rgba(26,110,142,0.1);
-    }
+    <p class="download"><a href="https://github.com/PleaseInconvenienceMe/pim/releases/latest">Download PIM for Android</a></p>
 
-    .nav-logo {
-      font-weight: 700;
-      font-size: 1.2rem;
-      color: var(--primary);
-      letter-spacing: 0.1em;
-      text-decoration: none;
-    }
+    <p><strong>Already have PIM from Google Play?</strong> Uninstall it first, restart your phone, and then install this one. You’ll have to set up your restricted apps again.</p>
 
-    main {
-      flex: 1;
-      display: flex;
-      justify-content: center;
-      padding: 60px 24px;
-    }
+    <h2>How to install it</h2>
+    <ol class="steps">
+      <li>On your phone, tap the download button above. On the page that opens, tap the file that ends in .apk. When it finishes downloading, open it.</li>
+      <li>Android will say your browser isn’t allowed to install apps. Tap <strong>Settings</strong> and allow it.</li>
+      <li>Go back and tap <strong>Install</strong>.</li>
+      <li>If Google Play Protect warns you, tap <strong>Install anyway</strong>. It does that because the app didn’t come from the Play Store.</li>
+    </ol>
 
-    .content { max-width: 560px; width: 100%; }
+    <h2>If your phone makes you wait a day</h2>
+    <p>Google has made it more difficult to install an app outside of Google Play. Your phone may make you change a setting and then wait 24 hours before you can install PIM. (Yes, really, 24 hours.)</p>
+    <p>Most people won’t see this yet. If you do, follow <a href="https://developer.android.com/developer-verification/guides/faq#advanced-flow">Google’s instructions</a>.</p>
 
-    h1 {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(1.6rem, 4vw, 2.2rem);
-      margin-bottom: 16px;
-      color: var(--text);
-      text-align: center;
-    }
+    <h2>Getting updates</h2>
+    <p>This version doesn’t update itself. You can check back here now and then, or use <a href="https://github.com/ImranR98/Obtainium">Obtainium</a>, a free app that does it for you. PIM is also on <a href="https://f-droid.org/packages/com.pleaseinconvenienceme.pim/">F-Droid</a>, an app store for free, open source apps, but new versions can take a little longer to show up there.</p>
 
-    .lead {
-      color: var(--text-muted);
-      font-size: 1.05rem;
-      line-height: 1.7;
-      margin-bottom: 36px;
-      text-align: center;
-    }
+    <h2>If you want to chip in</h2>
+    <p>People who buy PIM on Google Play pay for the work I put into it. If you use the free version and want to help out, there’s a <a href="/support.html">support page</a>. But you don’t have to. You get the same app either way.</p>
 
-    .download-wrap { text-align: center; margin-bottom: 12px; }
-
-    .download-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      background: var(--primary);
-      color: var(--white);
-      text-decoration: none;
-      padding: 14px 28px;
-      border-radius: 10px;
-      font-weight: 600;
-      font-size: 1.05rem;
-      transition: background 0.2s;
-    }
-    .download-btn:hover { background: var(--primary-light); }
-
-    .version-note {
-      text-align: center;
-      color: var(--text-muted);
-      font-size: 0.85rem;
-      margin-bottom: 44px;
-    }
-
-    h2 {
-      font-family: 'Josefin Sans', sans-serif;
-      font-size: 1.15rem;
-      font-weight: 600;
-      margin-bottom: 14px;
-      color: var(--text);
-    }
-
-    ol { margin: 0 0 32px 20px; }
-    ol li {
-      color: var(--text-muted);
-      font-size: 1rem;
-      line-height: 1.7;
-      margin-bottom: 10px;
-      padding-left: 4px;
-    }
-
-    p { color: var(--text-muted); font-size: 1rem; line-height: 1.7; margin-bottom: 20px; }
-
-    .callout {
-      background: #fff8e1;
-      border: 1px solid #f0c040;
-      border-radius: 12px;
-      padding: 18px 22px;
-      color: #7a6000;
-      font-size: 0.95rem;
-      line-height: 1.65;
-      margin-bottom: 32px;
-    }
-
-    .callout strong { color: #5c4800; }
-
-    a { color: var(--primary); }
-
-    footer { background: var(--text); color: rgba(255,255,255,0.7); padding: 52px 40px 28px; }
-    footer a { display: block; color: rgba(255,255,255,0.88); text-decoration: none;
-               font-size: 0.98rem; line-height: 1.3; margin-bottom: 13px; overflow-wrap: anywhere; }
-    footer a:hover { color: white; }
-    .footer-inner { max-width: 1000px; margin: 0 auto; text-align: left; }
-    .footer-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
-    .footer-head { font-size: 0.9rem; font-weight: 600; color: #7fc4de; margin-bottom: 16px; }
-    .footer-end { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-top: 24px;
-                  padding-top: 22px; border-top: 1px solid rgba(255,255,255,0.14); font-size: 0.8rem; }
-    .footer-logo { font-family: 'Josefin Sans', sans-serif; font-weight: 700; font-size: 1.35rem;
-                   letter-spacing: 0.08em; color: white; }
-    @media (max-width: 600px) {
-      footer { padding: 40px 24px 24px; }
-      .footer-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .footer-cols > div:last-child { grid-column: 1 / -1; }
-    }
-
-    @media (max-width: 600px) {
-      nav { padding: 16px 20px; }
-      main { padding: 40px 20px; }
-    }
-  </style>
-  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "35da5de91ae241a180ee8f3052ffc3c9"}'></script><!-- End Cloudflare Web Analytics -->
-</head>
-<body>
-
-  <nav>
-    <a href="/" class="nav-logo">PIM</a>
-  </nav>
-
-  <main>
-    <div class="content">
-      <h1>The open source version</h1>
-      <p class="lead">
-        PIM's source code is public, and this build is free — every feature unlocked,
-        no trial, no purchase. It's the same app as the Play Store version with the
-        billing code removed. It&rsquo;s Android only &mdash; on iPhone, PIM is on the
-        <a href="https://apps.apple.com/us/app/pim-please-inconvenience-me/id6761953470">App Store</a>.
-      </p>
-
-      <div class="download-wrap">
-        <a class="download-btn" href="https://github.com/PleaseInconvenienceMe/pim/releases/latest">
-          Download the APK
-        </a>
-      </div>
-      <p class="version-note">Hosted on <a href="https://github.com/PleaseInconvenienceMe/pim">GitHub</a> &middot; always the latest release</p>
-
-      <div class="callout">
-        <strong>Already have PIM from Google Play?</strong> Uninstall it first, restart your
-        phone, then install.
-        <span style="display:block; margin-top:12px;">The two builds are signed differently, so
-        Android won't install one over the other. You'll have to set up your restricted apps again.</span>
-      </div>
-
-      <h2>How to install it</h2>
-      <ol>
-        <li>Tap the download button above on your phone, and open the APK file when it finishes.</li>
-        <li>Android will warn you that your browser isn't allowed to install apps. Tap <em>Settings</em> in that prompt and turn on the permission for whichever app you downloaded with.</li>
-        <li>Go back and tap <em>Install</em>.</li>
-        <li>If Play Protect asks, choose <em>Install anyway</em> — it flags anything not downloaded from the Play Store.</li>
-      </ol>
-
-      <h2>Staying updated</h2>
-      <p>
-        Sideloaded apps don't update themselves. Either check back here now and then, or
-        use <a href="https://github.com/ImranR98/Obtainium">Obtainium</a>, a free app that
-        watches GitHub releases and updates PIM automatically.
-      </p>
-
-      <h2>Why is it free?</h2>
-      <p>
-        The Play Store version is a one-time purchase, and that's what funds the work.
-        If you use the free build and want to chip in anyway, there's a
-        <a href="/support.html">support page</a>. Either way, the app is the same — nothing
-        is held back.
-      </p>
-
-      <h2>The code</h2>
-      <p>
-        Everything lives at
-        <a href="https://github.com/PleaseInconvenienceMe/pim">github.com/PleaseInconvenienceMe/pim</a>,
-        licensed GPL-3.0. Bug reports are welcome in the issue tracker.
-      </p>
-    </div>
-  </main>
-
-  <footer>
-    <div class="footer-inner">
-      <div class="footer-cols">
-        <div>
-          <p class="footer-head">About</p>
-          <a href="/">Home</a>
-          <a href="/blog/why-pim/">Why PIM?</a>
-          <a href="/blog/">Blog</a>
-        </div>
-        <div>
-          <p class="footer-head">Apps</p>
-          <a href="https://play.google.com/store/apps/details?id=com.pleaseinconvenienceme.pim">PIM for Android</a>
-          <a href="https://apps.apple.com/us/app/pim-please-inconvenience-me/id6761953470">PIM for iPhone</a>
-          <a href="/opensource.html">Open source version</a>
-        </div>
-        <div>
-          <p class="footer-head">Connect</p>
-          <a href="/press.html">Featured in</a>
-          <a href="/support.html">Support PIM</a>
-          <a href="mailto:hello@pleaseinconvenienceme.com">hello@pleaseinconvenienceme.com</a>
-        </div>
-      </div>
-      <div class="footer-end">
-        <span class="footer-logo">PIM</span>
-        <span>&copy; 2026 Please Inconvenience Me</span>
-      </div>
-    </div>
-  </footer>
-
-</body>
-</html>
+    <h2>The code</h2>
+    <p>It’s on <a href="https://github.com/PleaseInconvenienceMe/pim">GitHub</a>, under the GPL-3.0 license. If you find a bug, you can report it there.</p>
+  </article>
