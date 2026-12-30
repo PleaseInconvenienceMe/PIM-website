@@ -124,6 +124,13 @@ article .post-date { font-size: 0.95rem; color: var(--text-muted); margin-bottom
   .shift span { display: block; font-size: 0.875rem; }
 }
 
+/* ─── COMPARISON TABLE ─── */
+.post table { width: 100%; border-collapse: collapse; margin: 8px 0 36px; font-size: 1.05rem; line-height: 1.5; }
+.post th, .post td { text-align: left; vertical-align: top; padding: 14px 16px 14px 0; border-bottom: 1px solid rgba(26,110,142,0.15); }
+.post td:first-child { font-weight: 600; }
+.post td a { color: var(--primary); font-weight: 600; }
+@media (max-width: 600px) { .post table { font-size: 0.95rem; } .post th, .post td { padding-right: 10px; } }
+
 .arrow { width: 1.05em; height: 1.05em; margin-right: 6px; vertical-align: -0.16em; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
 .post .post-back { margin: 48px 0 0; }
 
