@@ -16,6 +16,6 @@ And I think that’s what you’d get if I added something as complicated as sch
 
 I’m not ruling it out entirely. I may still add some kind of scheduling at some point. But above everything else, I want PIM to be easy to use. Straightforward inconveniencing, just like the full name, “Please Inconvenience Me,” promises.
 
-But I did think about what he really wanted, which was just some time off from the restrictions.
+However, I did think about what he really wanted, which was just some time off from the restrictions.
 
 So one thing I may do instead is add a “Pause” button that pauses ALL your restrictions at once, for a set period of time. No schedules to set up. You’d just tap it when you wanted a break — though you’d still need to do a task in order to get the pause.
