@@ -38,4 +38,4 @@ AppBlock is one of the most popular app blockers for Android, with over 10 milli
 
 You can try PIM on [Google Play](https://play.google.com/store/apps/details?id=com.pleaseinconvenienceme.pim) or the [App Store](https://apps.apple.com/us/app/pim-please-inconvenience-me/id6761953470), free for 7 days, and then a one-time purchase, no subscriptions. There’s also a [free, open source version](/opensource.html) for Android.
 
-(AppBlock’s features and prices are as of December 2026.)
+(AppBlock’s features and prices updated December 2026.)
