@@ -132,9 +132,6 @@ article .post-date { font-size: 0.95rem; color: var(--text-muted); margin-bottom
 @media (max-width: 600px) { .post table { font-size: 0.95rem; } .post th, .post td { padding-right: 10px; } }
 
 /* ─── OPEN SOURCE PAGE ─── */
-.post .download { margin: 36px 0; }
-.post .download a { display: inline-block; background: var(--primary); color: white; padding: 14px 28px; border-radius: 50px; text-decoration: none; }
-.post .download a:hover { background: var(--primary-light); }
 .post .steps li { margin-bottom: 12px; padding-left: 4px; }
 
 .arrow { width: 1.05em; height: 1.05em; margin-right: 6px; vertical-align: -0.16em; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
