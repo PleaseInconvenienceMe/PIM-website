@@ -20,7 +20,7 @@ Yes, I did miss a step. I got it working later. But the basics shouldn’t be th
 
 ## How they work
 
-**Opal** blocks apps: right now, on a schedule, or after you’ve used them for a certain amount of time. When I opened Instagram, I got a huge Opal screen. To get past it, I had to go into Opal, tap to unblock Instagram, and then sit in a “waiting room” and watch a little video. (You can switch it to a brain game, if you find the setting. There’s also a Hard Mode, which doesn’t let you in at all.)
+**Opal** blocks apps: right now, on a schedule, or after you’ve used them for a certain amount of time. When I opened Instagram, I got a huge Opal screen. To get past it, I had to go into Opal, tap to unblock Instagram, and then sit in a “waiting room” and watch a little video. (There’s also a Hard Mode, which doesn’t let you in at all.)
 
 The closest thing to what I wanted is called an Open Limit. You wait, and then you get in for a few minutes, up to 10 times a day.
 
