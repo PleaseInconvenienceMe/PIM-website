@@ -38,7 +38,7 @@ I take that difference seriously when I design it. An early version erased every
 
 You always get in, in the end. There are no guilt charts, no broken streaks, no screens telling you how much time you wasted this week. If you do the task, you get the app. PIM is a speed bump, not a locked door.
 
-## When someone else picks the side for you
+## PIM can only help if you *choose* to use it
 
 All of this changes when PIM is imposed on someone. Say a parent installs it on a teenager’s phone. Now the friction isn’t something that was chosen. It’s something done to them. And that does feel like a punishment.
 
