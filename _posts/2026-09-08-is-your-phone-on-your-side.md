@@ -42,7 +42,7 @@ You always get in, in the end. There are no guilt charts, no broken streaks, no 
 
 All of this changes when PIM is imposed on someone. Say a parent installs it on a teenager’s phone. Now the friction isn’t something that was chosen. It’s something done to them. And that does feel like a punishment.
 
-It also won’t work. A teenager who didn’t want PIM will have it uninstalled about as fast as you can say “screen time.” Friction only helps when the person on the other side of it wants it there.
+It also won’t work. A teenager who didn’t want PIM will have it uninstalled about as fast as you can say “screen time.”
 
 If you’re worried about a teen’s phone use, I think a flip phone is a more honest tool. Or a conversation, and letting them pick which apps they want to slow down. Friction only helps if it’s voluntary.
 
