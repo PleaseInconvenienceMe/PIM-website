@@ -44,7 +44,7 @@ All of this changes when PIM is imposed on someone. Say a parent installs it on 
 
 It also won’t work. A teenager who didn’t want PIM will have it uninstalled about as fast as you can say “screen time.” Friction only helps when the person on the other side of it wants it there.
 
-If you’re worried about a teen’s phone use, I think a flip phone is a more honest tool. Or better, a conversation, and letting them pick which apps they want to slow down. Buy-in is what makes friction feel like help.
+If you’re worried about a teen’s phone use, I think a flip phone is a more honest tool. Or a conversation, and letting them pick which apps they want to slow down. Friction only helps if it’s voluntary.
 
 ## Putting PIM on your side from day one
 
