@@ -1,5 +1,5 @@
 ---
-title: "Is Your Phone on Your Side?"
+title: "Is your phone on your side?"
 description: "Most of your apps make more money the longer you scroll. Is your phone working for you, or for someone else?"
 image: /blog/images/puppet-strings.jpg
 image_alt: "A wooden puppet on strings, controlled by a wooden hand above it"

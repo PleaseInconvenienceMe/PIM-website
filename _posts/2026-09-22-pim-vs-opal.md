@@ -1,5 +1,5 @@
 ---
-title: "PIM vs. Opal: Which One Should You Choose?"
+title: "PIM vs. Opal: which one should you choose?"
 description: "I just wanted something to happen when I open Instagram. Here’s how PIM and Opal compare on setup, price, and how they work."
 image: /blog/images/pim-vs-opal.jpg
 image_alt: "Two phones side by side. Opal shows a glowing gem, a score of 94, screen time totals and a list of culprits. PIM shows one math problem, 7 + 13."

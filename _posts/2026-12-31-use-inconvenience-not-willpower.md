@@ -1,5 +1,5 @@
 ---
-title: "Resolving to Use Your Phone Less This Year? Use Inconvenience, Not Willpower"
+title: "Resolving to use your phone less this year? Use inconvenience, not willpower"
 description: "Imagine trying to eat fewer cookies while carrying a fresh batch in your pocket. That’s what it’s like to try to use your phone less."
 image: /blog/images/everyone-on-phones.jpg
 image_alt: "Four people waiting outside a café, each of them on a phone"

@@ -1,5 +1,5 @@
 ---
-title: "PIM vs. AppBlock: Which One Should You Choose?"
+title: "PIM vs. AppBlock: which one should you choose?"
 description: "Want to make Instagram harder to open, without blocking it completely? Here’s how PIM and AppBlock compare on setup, price, and how they work."
 image: /blog/images/pim-vs-appblock.jpg
 image_alt: "Two phones side by side. AppBlock shows a list of blocking conditions: time, usage limit, launch count, location and Wi-Fi. PIM shows one math problem, 7 + 13."

@@ -1,5 +1,5 @@
 ---
-title: "What Is Friction Maxxing? (And Why Your Phone Needs Friction)"
+title: "What is friction maxxing? (And why your phone needs friction)"
 description: "Friction maxxing means making some things in your life a little less convenient, deliberately. Here’s why your phone needs it."
 image: "/blog/images/friction-maxxing.jpg"
 image_alt: "An old-fashioned alarm clock on a small white bedside table"

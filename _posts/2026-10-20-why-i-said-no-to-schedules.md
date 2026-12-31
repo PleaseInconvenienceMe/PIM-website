@@ -1,5 +1,5 @@
 ---
-title: "A User Asked Me to Add Schedules to PIM. I Said No."
+title: "A user asked me to add schedules to PIM. I said no."
 description: "Most screen time apps are annoyingly complex. Here’s why I’d rather keep PIM simple than add one more feature."
 image: /blog/images/no-schedules.jpg
 image_alt: "An open paper planner with a few notes scribbled in it"

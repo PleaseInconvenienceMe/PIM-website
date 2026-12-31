@@ -1,5 +1,5 @@
 ---
-title: "Why You Keep Uninstalling Your App Blockers"
+title: "Why you keep uninstalling your app blockers"
 description: "Strict app blockers get uninstalled. Here’s why inconvenience works better."
 image: /blog/images/uninstall-app-blocker.jpg
 image_alt: "A phone asking “Do you want to uninstall this app?” about an app called Random App Blocker"
