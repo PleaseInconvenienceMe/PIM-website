@@ -36,7 +36,7 @@ A punishment comes after you’ve done something wrong. PIM comes before you’v
 
 I take that difference seriously when I design it. An early version erased everything you’d typed if you made a single mistake in the random string. It worked, in the sense that it was very annoying. But it felt like a punishment, so I took it out.
 
-You always get in, in the end. There are no guilt charts, no broken streaks, no screens telling you how much time you wasted this week. If you do the task, you get the app. PIM is a speed bump, not a locked door, and it’s definitely not a scolding.
+You always get in, in the end. There are no guilt charts, no broken streaks, no screens telling you how much time you wasted this week. If you do the task, you get the app. PIM is a speed bump, not a locked door.
 
 ## When someone else picks the side for you
 
