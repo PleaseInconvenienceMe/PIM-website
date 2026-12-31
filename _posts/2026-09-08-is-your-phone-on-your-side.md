@@ -54,8 +54,6 @@ If you’re trying PIM, start slow.
 - Pick short tasks. A quick math problem is enough to make you stop and think.
 - Don’t choose the shortest session length, thinking that stricter is better. The goal is to keep PIM installed, and to keep the most addictive apps restricted. Then, adjust as you need to.
 
-You can always add more later. It’s easier to tighten something that already feels reasonable than to keep using something that feels like a punishment.
-
 Most of your apps are working for someone else. PIM is working for you.
 
 *You can try PIM on [Google Play](https://play.google.com/store/apps/details?id=com.pleaseinconvenienceme.pim) or the [App Store](https://apps.apple.com/us/app/pim-please-inconvenience-me/id6761953470), free for 7 days, and then a one-time purchase, no subscriptions. There’s also a [free, open source version](/opensource.html) for Android.*
