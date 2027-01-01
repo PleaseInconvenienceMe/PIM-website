@@ -5,10 +5,13 @@
       <a href="{% if include.home %}#how{% else %}/#how{% endif %}">How it works</a>
       <a href="/blog/">Blog</a>
     </nav>
-    {% comment %}A page hides the Try free button with hide_get_app: true in its front matter (the open source page does).{% endcomment %}
-    {%- unless page.hide_get_app %}
+    {% comment %}A page hides the Try free button with hide_get_app: true in its front matter (the open source page does).
+    It keeps the button's space, invisible and not clickable, so the other header links don't move.{% endcomment %}
+    {%- if page.hide_get_app %}
+    <span class="try try-hidden" aria-hidden="true">Try free for 7 days</span>
+    {%- else %}
     <a class="try" href="{% if include.home %}#get{% else %}/get/{% endif %}">Try free for 7 days</a>
-    {%- endunless %}
+    {%- endif %}
     <details class="menu">
       <summary aria-label="Menu"><span></span><span></span><span></span></summary>
       <div class="menu-panel">

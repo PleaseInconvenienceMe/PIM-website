@@ -6,7 +6,7 @@
   });
 
   // Try free: phones go straight to their store; computers get the download pop-up
-  var t = document.querySelector('.site-nav .try');
+  var t = document.querySelector('.site-nav a.try');
   if (!t) return;
   var ua = navigator.userAgent;
   var ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);

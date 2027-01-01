@@ -27,6 +27,8 @@
 .site-nav .try { background:#fff; color:var(--primary-dark); font-weight:700; padding:10px 20px; border-radius:50px; font-size:0.92rem;
   box-shadow:0 6px 20px rgba(0,0,0,0.18); white-space:nowrap; }
 .site-nav .try:hover { color:var(--primary-dark); background:#e8f4f8; }
+/* Hidden Try free button: keeps its space so the other links don't move */
+.site-nav .try-hidden { visibility:hidden; pointer-events:none; }
 .site-nav a:focus-visible, .menu summary:focus-visible { outline:3px solid #ffd84a; outline-offset:3px; }
 .menu { display:none; position:relative; }
 .menu summary { list-style:none; width:44px; height:44px; display:flex; flex-direction:column; justify-content:center; align-items:center; gap:5px; cursor:pointer; border-radius:10px; }
