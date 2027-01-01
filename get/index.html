@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Get PIM – Please Inconvenience Me</title>
+<meta name="robots" content="noindex" />
+<link rel="icon" type="image/png" href="/favicon.png" />
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "35da5de91ae241a180ee8f3052ffc3c9"}'></script><!-- End Cloudflare Web Analytics -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Josefin+Sans:wght@700&display=swap" rel="stylesheet" />
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Inter',sans-serif;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:32px 20px;
+    color:#fff;background:linear-gradient(160deg,#0f2027 0%,#1A6E8E 50%,#2a8fb5 100%)}
+  h1{font-family:'Josefin Sans',sans-serif;font-size:4rem;letter-spacing:.08em;margin-bottom:8px}
+  p{color:rgba(255,255,255,.85);line-height:1.6;margin-bottom:28px}
+  .btns{display:flex;flex-direction:column;align-items:center;gap:14px}
+  .apk{margin-top:22px;font-size:.9rem} .apk a{color:#fff}
+  .store-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: #000;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 10px;
+      text-decoration: none;
+      transition: transform 0.2s, opacity 0.2s;
+      min-width: 180px;
+    }
+
+    .store-btn:hover { transform: translateY(-2px); opacity: 0.85; }
+
+    .store-btn svg { flex-shrink: 0; }
+
+    .store-btn-text { text-align: left; }
+    .store-btn-text .sub { font-size: 0.65rem; font-weight: 400; opacity: 0.85; display: block; color: white; text-transform: uppercase; letter-spacing: 0.04em; }
+    .store-btn-text .main { font-size: 1rem; font-weight: 700; display: block; line-height: 1.2; color: white; }
+
+    
+</style>
+</head>
+<body>
+<main>
+  <h1>PIM</h1>
+  <p id="msg">Opening your app store&hellip;<br>If nothing happens, pick your store below.</p>
+  <div class="btns"><div class="coming-soon-wrap">
+          <a href="https://play.google.com/store/apps/details?id=com.pleaseinconvenienceme.pim" class="store-btn">
+            <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.6 3,21.09 3,20.5" fill="#00B0FF"/>
+              <path d="M6.05,2.66L16.81,8.88L14.54,11.15L6.05,2.66Z" fill="#00C853"/>
+              <path d="M20.16,10.81C20.5,11.08 20.75,11.5 20.75,12C20.75,12.5 20.5,12.92 20.16,13.19L17.89,14.5L15.39,12L17.89,9.5L20.16,10.81" fill="#FFD400"/>
+              <path d="M16.81,15.12L6.05,21.34L14.54,12.85L16.81,15.12Z" fill="#FF3D00"/>
+            </svg>
+            <div class="store-btn-text">
+              <span class="sub">Get it on</span>
+              <span class="main">Google Play</span>
+
+            </div>
+          </a>
+        </div>
+        <div class="coming-soon-wrap">
+          <a href="https://apps.apple.com/us/app/pim-please-inconvenience-me/id6761953470" class="store-btn apple">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            <div class="store-btn-text">
+              <span class="sub">Download on the</span>
+              <span class="main">App Store</span>
+            </div>
+          </a>
+        </div></div>
+  <p class="apk">Get the <a href="/opensource.html">open source APK</a></p>
+</main>
+<script>
+  // Sends phones straight to their store; computers see both buttons.
+  {
+    const ua=navigator.userAgent;
+    const ios=/iPhone|iPad|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+    const android=/Android/.test(ua);
+    if(ios) location.replace('https://apps.apple.com/us/app/pim-please-inconvenience-me/id6761953470');
+    else if(android) location.replace('https://play.google.com/store/apps/details?id=com.pleaseinconvenienceme.pim');
+    else document.getElementById('msg').textContent='Choose your phone\'s app store.';
+  }
+</script>
+</body>
+</html>

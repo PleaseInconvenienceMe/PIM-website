@@ -588,27 +588,214 @@
       opacity: 1;
       transform: translateY(0);
     }
+
+    /* ─── SAMPLE CHANGES ─── */
+    .sample-note { background:#fff4c2; color:#4a3b00; font-size:0.85rem; text-align:center; padding:8px 16px; position:relative; z-index:200; }
+    .hero { min-height: 0; display:block; text-align:left; padding: 96px 48px 64px; }
+    .hero-grid { position:relative; z-index:1; max-width:1120px; margin:0 auto; display:grid;
+      grid-template-columns: minmax(0,1.15fr) minmax(0,0.85fr); gap:48px; align-items:center; }
+    .hero-content { max-width:none; }
+    .hero h1 { font-size: clamp(4rem, 8vw, 6.5rem); margin-bottom: 8px; }
+    .hero .full-name { font-size: clamp(1rem, 1.6vw, 1.35rem); margin-bottom: 28px; }
+    .hero .tagline { font-size: clamp(1.3rem, 2.4vw, 1.75rem); line-height:1.35; margin-bottom: 30px; }
+    .hero .tagline .t1 { opacity:0.8; display:block; margin-bottom:4px; }
+    .hero .tagline .t2 { font-size:1.2em; display:block; }
+    .hero-sub { color: rgba(255,255,255,0.85); font-size:1.05rem; line-height:1.6; max-width:30em; margin-bottom:28px; }
+    .hero-btns { justify-content:flex-start; }
+    .hero .apk-note { margin-top:16px; }
+    .hero-phones { position:relative; height: 480px; max-width: 400px; width:100%; justify-self:center; }
+    .ph { position:absolute; background:#0d1418; padding:9px; border-radius:34px;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.38); }
+    .ph img { display:block; height: 440px; width:auto; border-radius: 26px; }
+    .ph.back { left: 0; top: 0; transform: rotate(-3deg); }
+    .ph.front { right: 0; bottom: 0; }
+    /* features: four cards on one row instead of 3 + 1 */
+    .features-grid { grid-template-columns: repeat(4, minmax(0,1fr)); max-width:1120px; gap:20px; }
+    .feature-card { padding: 32px 22px; }
+    @media (max-width: 1000px) { .features-grid { grid-template-columns: repeat(2, minmax(0,1fr)); max-width:760px; } }
+    /* reviews: three named reviews in one row */
+    .testimonials-grid { grid-template-columns: repeat(3, minmax(0,1fr)); max-width:1120px; align-items:stretch; }
+    .testimonial { display:flex; flex-direction:column; justify-content:space-between; }
+    .testimonial { padding: 30px 28px; }
+    .testimonial p { font-size: 1rem; }
+    .testimonial cite b { color: var(--text); }
+    .press-line { text-align:center; color: var(--text-muted); margin: 36px auto 0; max-width: 720px; line-height:1.6; }
+    .press-line a { color: var(--primary); font-weight:600; text-decoration:none; }
+    @media (max-width: 900px) {
+      .hero { padding: 96px 24px 56px; }
+      .hero-grid { grid-template-columns: minmax(0,1fr); gap: 36px; }
+      .hero-content { text-align:center; }
+      .hero-sub { margin-left:auto; margin-right:auto; }
+      .hero-btns { justify-content:center; }
+      .hero-phones { height: 360px; max-width: 300px; margin: 0 auto; justify-self:center; }
+      .ph img { height: 320px; border-radius: 20px; } .ph { padding:7px; border-radius:26px; }
+      .testimonials-grid { grid-template-columns: minmax(0,1fr); max-width:560px; }
+    }
+    @media (max-width: 600px) {
+      .features-grid { grid-template-columns: minmax(0,1fr); }
+      .hero-phones { height: 320px; max-width: 250px; }
+      .ph img { height: 280px; border-radius: 18px; } .ph { padding:6px; border-radius:23px; }
+      .ph.back { left: 0; } .ph.front { right: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) { .hero::before, .hero::after { animation:none; } .reveal { opacity:1; transform:none; transition:none; } }
+
+    /* ─── v2: header ─── */
+    .site-nav { position:absolute; top:0; left:0; right:0; z-index:100; max-width:1216px; margin:0 auto;
+      display:flex; align-items:center; gap:32px; padding:22px 48px; }
+    .site-nav a { color:rgba(255,255,255,0.9); text-decoration:none; font-weight:500; font-size:0.95rem; }
+    .site-nav a:hover { color:#fff; }
+    .site-nav .logo { display:flex; align-items:center; gap:10px; margin-right:auto; }
+    .site-nav .logo img { width:36px; height:36px; border-radius:50%; }
+    .site-nav .logo span { font-family:'Josefin Sans',sans-serif; font-weight:700; font-size:1.35rem; letter-spacing:0.08em; color:#fff; padding-top:3px; }
+    .site-nav .links { display:flex; gap:32px; position:static; padding:0; justify-content:flex-start; z-index:auto; }
+    .site-nav .try { background:#fff; color:var(--primary-dark); font-weight:700; padding:10px 20px; border-radius:50px; font-size:0.92rem;
+      box-shadow:0 6px 20px rgba(0,0,0,0.18); white-space:nowrap; }
+    .site-nav .try:hover { color:var(--primary-dark); background:#e8f4f8; }
+    .site-nav a:focus-visible, .menu summary:focus-visible, .car-btn:focus-visible, .dot:focus-visible, .gallery:focus-visible { outline:3px solid #ffd84a; outline-offset:3px; }
+    .menu { display:none; position:relative; }
+    .menu summary { list-style:none; width:44px; height:44px; display:flex; flex-direction:column; justify-content:center; align-items:center; gap:5px; cursor:pointer; border-radius:10px; }
+    .menu summary::-webkit-details-marker { display:none; }
+    .menu summary span { display:block; width:22px; height:2px; background:#fff; border-radius:2px; }
+    .menu-panel { position:absolute; right:0; top:52px; background:#fff; border-radius:14px; padding:8px; min-width:190px;
+      box-shadow:0 16px 40px rgba(0,0,0,0.25); display:flex; flex-direction:column; }
+    .site-nav .menu-panel a { color:var(--text); padding:12px 14px; border-radius:8px; font-size:1rem; }
+    .site-nav .menu-panel a:hover { background:var(--accent); color:var(--text); }
+    .hero { padding-top: 100px; }
+    @media (max-width: 900px) { .site-nav { padding:18px 24px; gap:20px; } .site-nav .links { gap:20px; } }
+    @media (max-width: 700px) {
+      .site-nav .links { display:none; }
+      .menu { display:block; }
+      .site-nav { gap:8px; padding:14px 16px; }
+      .site-nav .try { padding:9px 14px; font-size:0.85rem; }
+      .hero { padding-top: 92px; }
+    }
+    /* ─── v2: swipeable screenshots ─── */
+    .screenshots-section { padding: 90px 0 70px; }
+    .carousel { position:relative; max-width:1120px; margin:0 auto; padding:0 64px; }
+    .gallery { display:flex; gap:20px; overflow-x:auto; scroll-snap-type:x mandatory; scroll-behavior:auto;
+      justify-content:flex-start; padding:8px 4px 20px; scrollbar-width:none; overscroll-behavior-x:contain; }
+    .gallery::-webkit-scrollbar { display:none; }
+    .slide { flex:0 0 auto; margin:0; scroll-snap-align:start; text-align:center; }
+    .gallery .slide img { height:420px; width:auto; border-radius:18px; scroll-snap-align:none; display:block; }
+    .slide figcaption { margin-top:12px; font-size:0.9rem; color:var(--text-muted); font-weight:500; }
+    .car-btn { position:absolute; top:190px; width:48px; height:48px; border-radius:50%; border:1px solid rgba(26,110,142,0.18);
+      background:#fff; color:var(--primary-dark); font-size:1.8rem; line-height:1; cursor:pointer;
+      box-shadow:0 6px 18px rgba(15,32,39,0.14); display:flex; align-items:center; justify-content:center; padding-bottom:4px; }
+    .car-btn.prev { left:6px; } .car-btn.next { right:6px; }
+    .car-btn:disabled { opacity:0.35; cursor:default; }
+    .dots { display:flex; justify-content:center; gap:0; margin-top:6px; }
+    .dot { width:36px; height:36px; border:0; background:none; cursor:pointer; display:flex; align-items:center; justify-content:center; }
+    .dot span { width:9px; height:9px; border-radius:50%; background:rgba(26,110,142,0.25); transition:transform .2s, background .2s; }
+    .dot.seen span { background:var(--primary); }
+    .dot[aria-current="true"] span { transform:scale(1.3); }
+    @media (max-width: 700px) {
+      .screenshots-section { padding: 56px 0 40px; }
+      .carousel { padding:0; }
+      .car-btn { display:none; }
+      .gallery { padding:8px 20px 16px; gap:14px; scroll-padding:0 20px; }
+      .gallery .slide img { height:360px; }
+    }
+
+    /* ─── v4 ─── */
+    .hero { padding-top: 132px; padding-bottom: 64px; }
+    @media (min-width: 901px) { .hero-phones { height: 436px; } }
+    @media (min-width: 901px) { .ph img { height: 410px; } }
+    .feature-icon { width:54px; height:54px; margin:0 auto 16px; border-radius:50%; background:var(--accent);
+      color:var(--primary); display:flex; align-items:center; justify-content:center; font-size:0; }
+    .hero-btns .store-btn { transition: transform 0.2s, opacity 0.2s, box-shadow 0.3s; }
+    .hero-btns.flash .store-btn { animation: storeflash 1.1s ease-in-out 2; }
+    @keyframes storeflash { 0%,100% { box-shadow:0 0 0 0 rgba(255,255,255,0); } 50% { box-shadow:0 0 0 6px rgba(255,255,255,0.85); } }
+    @media (prefers-reduced-motion: reduce) { .hero-btns.flash .store-btn { animation:none; box-shadow:0 0 0 4px #fff; } }
+    @media (max-width: 900px) { .hero { padding-top: 104px; } }
+    @media (max-width: 700px) { .hero { padding-top: 92px; } }
+
+    /* ─── v5 ─── */
+    .hero { padding-top: 156px; padding-bottom: 60px; }
+    @media (max-width: 900px) { .hero { padding-top: 112px; } }
+    @media (max-width: 700px) { .hero { padding-top: 96px; } }
+    .dl { margin:auto; position:fixed; inset:0; height:fit-content; max-height:calc(100vh - 32px); overflow:auto; border:0; border-radius:24px; padding:36px 40px 32px; width:min(560px, calc(100vw - 32px)); color:var(--text);
+      box-shadow:0 30px 80px rgba(0,0,0,0.35); }
+    .dl::backdrop { background:rgba(15,32,39,0.6); }
+    .dl h2 { font-family:'Josefin Sans',sans-serif; font-size:1.9rem; letter-spacing:0.02em; text-align:center; color:var(--primary-dark); }
+    .dl-sub { text-align:center; color:var(--text-muted); margin:6px 0 22px; }
+    .dl-close { position:absolute; top:14px; right:16px; width:44px; height:44px; border:0; background:none; font-size:1.9rem; color:var(--text-muted); cursor:pointer; border-radius:50%; }
+    .dl-close:hover { background:var(--accent); color:var(--text); }
+    .dl-box { display:flex; align-items:center; justify-content:center; gap:28px; border:1px solid rgba(26,110,142,0.18); border-radius:18px; padding:22px; background:#fff; }
+    .qr { display:block; width:150px; height:150px; }
+    .dl-stores { display:flex; flex-direction:column; gap:12px; }
+    .dl-stores .coming-soon-wrap, .cta-btns .coming-soon-wrap { display:block; }
+    .dl-pc { margin-top:20px; text-align:center; }
+    .dl-pc p { font-size:0.85rem; font-weight:600; color:var(--text-muted); margin-bottom:10px; }
+    .dl-ext { display:flex; gap:10px; justify-content:center; flex-wrap:wrap; }
+    .ext-btn { border:1px solid rgba(26,110,142,0.3); color:var(--primary-dark); text-decoration:none; font-weight:600; font-size:0.92rem; padding:9px 18px; border-radius:50px; }
+    .ext-btn:hover { background:var(--accent); }
+    .dl :focus-visible { outline:3px solid var(--primary); outline-offset:3px; }
+    .cta-banner { text-align:left; padding: 80px 24px; }
+    .cta-grid { max-width:880px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; gap:48px; }
+    .cta-lead { font-family:'Playfair Display',serif; font-size:1.3rem; opacity:0.8; margin-bottom:6px !important; }
+    .cta-banner h2 { margin-bottom:12px; }
+    .cta-price { font-size:1.1rem; margin-bottom:28px !important; }
+    .cta-btns { display:flex; gap:16px; flex-wrap:wrap; }
+    .cta-qr { text-align:center; flex:none; }
+    .cta-qr .qr { width:150px; height:150px; background:#fff; padding:10px; border-radius:16px; box-sizing:content-box; }
+    .cta-qr p { margin:12px 0 0 !important; font-size:0.9rem; opacity:0.85; }
+    @media (max-width: 600px) {
+      .dl { padding:30px 20px 24px; }
+      .dl-box { flex-direction:column; gap:18px; padding:18px; }
+      .dl h2 { font-size:1.6rem; }
+    }
+    @media (max-width: 760px) {
+      .cta-grid { flex-direction:column; text-align:center; }
+      .cta-btns { flex-direction:column; align-items:center; }
+      .cta-qr { display:none; }
+    }
+
+    /* ─── v6 ─── */
+    .testimonials { padding-top: 24px; }
+    .ext-strip { background:var(--bg); display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:10px 20px; padding:22px 24px; text-align:center; }
+    .ext-strip p { color:var(--text-muted); font-size:0.95rem; }
+    .ext-strip a { color:var(--primary); font-weight:600; text-decoration:none; font-size:0.95rem; border-bottom:1px solid rgba(26,110,142,0.35); padding:6px 0 2px; }
+    .ext-strip a:hover { border-color:var(--primary); }
+
+    /* ─── v8: phones about 13% larger ─── */
+    @media (min-width: 901px) { .hero-phones { height: 494px; max-width: 452px; } .ph img { height: 464px; } .ph { border-radius:36px; } .ph img { border-radius:28px; } }
+    @media (max-width: 900px) { .hero-phones { height: 402px; max-width: 338px; } .ph img { height: 362px; } }
+    @media (max-width: 600px) { .hero-phones { height: 358px; max-width: 284px; } .ph img { height: 316px; } }
+    /* v9: less space under the header on laptops */
+    @media (min-width: 901px) { .hero { padding-top: 112px; } }
   </style>
   <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "35da5de91ae241a180ee8f3052ffc3c9"}'></script><!-- End Cloudflare Web Analytics -->
 </head>
 <body>
 
   <!-- NAV -->
-  <nav>
-    <a href="/blog/why-pim/">Why PIM?</a>
-    <a href="/blog/">Blog</a>
-  </nav>
+  <header class="site-nav">
+    <a class="logo" href="/" aria-label="PIM home"><img src="/assets/home/favicon-96w.webp" width="36" height="36" alt="" /><span>PIM</span></a>
+    <nav class="links" aria-label="Main">
+      <a href="#how">How it works</a>
+      <a href="/blog/">Blog</a>
+    </nav>
+    <a class="try" href="#get">Try free for 7 days</a>
+    <details class="menu">
+      <summary aria-label="Menu"><span></span><span></span><span></span></summary>
+      <div class="menu-panel">
+        <a href="#how">How it works</a>
+        <a href="/blog/">Blog</a>
+        </div>
+    </details>
+  </header>
 
   <!-- HERO -->
   <section class="hero">
-    <div class="hero-content">
-<h1>PIM</h1>
-      <p class="full-name">Please Inconvenience Me</p>
-      <p class="tagline">
-        <span style="opacity: 0.8; display: block; margin-bottom: 8px;">You don't need more willpower.</span>
-        <span style="font-size: 1.2em;">You need more inconvenience.</span>
-      </p>
-      <div class="hero-btns">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <h1>PIM</h1>
+        <p class="full-name">Please Inconvenience Me</p>
+        <p class="tagline">
+          <span class="t1">You don't need more willpower.</span>
+          <span class="t2">You need more inconvenience.</span>
+        </p>
+        <div class="hero-btns" id="get">
         <div class="coming-soon-wrap">
           <a href="https://play.google.com/store/apps/details?id=com.pleaseinconvenienceme.pim" class="store-btn">
             <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -634,24 +821,34 @@
           </a>
         </div>
       </div>
-      <p class="apk-note">Get the <a href="/opensource.html">open source APK</a></p>
+        <p class="apk-note">Get the <a href="/opensource.html">open source APK</a></p>
+      </div>
+      <div class="hero-phones" aria-label="PIM on a phone">
+        <div class="ph back"><img src="/assets/home/shot-20260320-201159-560w.webp" width="560" height="1195" alt="PIM's list of apps, with Instagram, X and YouTube restricted" /></div>
+        <div class="ph front"><img src="/assets/home/shot-20260320-201413-560w.webp" width="560" height="1195" alt="PIM asking 7 + 13 before Instagram opens" /></div>
+      </div>
     </div>
   </section>
 
   <!-- SCREENSHOTS -->
-  <section class="screenshots-section">
+  <section class="screenshots-section" id="how">
     <div class="features-header reveal">
       <span class="section-label">The App</span>
-      <h2>See it in action.</h2>
+      <h2>How it works.</h2>
     </div>
-    <div class="gallery reveal">
-      <img src="screenshots/Screenshot_20260320-200812.webp" alt="PIM welcome screen" />
-      <img src="screenshots/Screenshot_20260320-201159.webp" alt="Restricted apps list" />
-      <img src="screenshots/Screenshot_20260320-201220.webp" alt="Countdown before app opens" />
-      <img src="screenshots/Screenshot_20260320-201413.webp" alt="Math challenge" />
-      <img src="screenshots/Screenshot_20260320-214336.webp" alt="Options and settings" />
-      <img src="screenshots/Screenshot_20260418-191614.webp" alt="Buy PIM" />
+    <div class="carousel">
+      <button type="button" class="car-btn prev" aria-label="Previous screenshot">&#8249;</button>
+      <div class="gallery" id="gallery" tabindex="0" role="region" aria-label="PIM screenshots. Scroll sideways or use the arrow keys.">
+<figure class="slide"><img src="/assets/home/shot-20260320-201159-480w.webp" width="480" height="1024" alt="List of apps with Instagram, X and YouTube restricted" loading="lazy" /><figcaption>Restricted apps list</figcaption></figure>
+<figure class="slide"><img src="/assets/home/shot-20260320-201413-480w.webp" width="480" height="1024" alt="A math task: 7 + 13 = ?, before Instagram opens" loading="lazy" /><figcaption>Math challenge</figcaption></figure>
+<figure class="slide"><img src="/assets/home/typing-challenge-480w.webp" width="480" height="1014" alt="A typing task: type fryvk nxb before TikTok opens" loading="lazy" /><figcaption>Typing challenge</figcaption></figure>
+<figure class="slide"><img src="/assets/home/shot-20260320-214336-480w.webp" width="480" height="1024" alt="Settings for task type, difficulty and delay" loading="lazy" /><figcaption>Options and settings</figcaption></figure>
+<figure class="slide"><img src="/assets/home/shot-20260320-200812-480w.webp" width="480" height="1024" alt="PIM welcome screen" loading="lazy" /><figcaption>PIM welcome screen</figcaption></figure>
+<figure class="slide"><img src="/assets/home/shot-20260418-191614-480w.webp" width="480" height="1024" alt="Buy PIM screen, $14.99 one-time purchase" loading="lazy" /><figcaption>Buy PIM</figcaption></figure>
+      </div>
+      <button type="button" class="car-btn next" aria-label="Next screenshot">&#8250;</button>
     </div>
+    <div class="dots"><button type="button" class="dot" aria-label="Show screenshot 1 of 6"><span></span></button><button type="button" class="dot" aria-label="Show screenshot 2 of 6"><span></span></button><button type="button" class="dot" aria-label="Show screenshot 3 of 6"><span></span></button><button type="button" class="dot" aria-label="Show screenshot 4 of 6"><span></span></button><button type="button" class="dot" aria-label="Show screenshot 5 of 6"><span></span></button><button type="button" class="dot" aria-label="Show screenshot 6 of 6"><span></span></button></div>
   </section>
 
   <!-- PROBLEM -->
@@ -667,22 +864,22 @@
     </div>
     <div class="features-grid">
       <div class="feature-card reveal">
-        <span class="feature-icon">🔒</span>
+        <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><path d="M12 15v2"/></svg></span>
         <h3>Restrict Any App</h3>
         <p>Choose the apps you want to restrict. PIM is free for 7 days — restrict as many apps as you want, and customize everything.</p>
       </div>
       <div class="feature-card reveal">
-        <span class="feature-icon">🧮</span>
+        <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2.5" width="14" height="19" rx="2"/><path d="M8.5 6.5h7"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01M8.5 14.5h.01M12 14.5h.01M8.5 18h.01M12 18h.01"/><path d="M15.5 14.5V18"/></svg></span>
         <h3>Tasks as Speed Bumps</h3>
         <p>PIM puts an inconvenient task between you and your apps. Math, typing, tapping — pick what works for you.</p>
       </div>
       <div class="feature-card reveal">
-        <span class="feature-icon">⏱</span>
+        <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2h4"/><circle cx="12" cy="14" r="8"/><path d="M12 14l3-3"/></svg></span>
         <h3>Limited Sessions</h3>
         <p>Decide how long your sessions should be. When they're over, the inconvenient task (customized by you) helps you stop doomscrolling.</p>
       </div>
       <div class="feature-card reveal">
-        <span class="feature-icon">⚠️</span>
+        <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 4h3a2 2 0 0 1 2 2v14"/><path d="M2 20h3"/><path d="M13 20h9"/><path d="M10 12v.01"/><path d="M13 4.56v16.16a1 1 0 0 1-1.24.97L5 20V5.56a2 2 0 0 1 1.52-1.94l4-1A2 2 0 0 1 13 4.56z"/></svg></span>
         <h3>Inconvenience, Not Blocking</h3>
         <p>PIM doesn't lock you out — it makes you do some work. Often that's all you need to stop endless scrolling.</p>
       </div>
@@ -697,50 +894,59 @@
     </div>
     <div class="testimonials-grid">
       <blockquote class="testimonial reveal">
-        <p>&ldquo;I love this app! What a great way to slow down my less-productive urges in a way that provides just enough friction to subtly influence my behavior, but not so much that I don&rsquo;t want the controls in the first place. Brilliantly done and very professional look and feel.&rdquo;</p>
-        <cite>Google Play review</cite>
+        <p>&ldquo;I’ve tried maybe half a dozen different screen time limiters and this is my favorite… I’ve found the solution to be far more sustainable than others I’ve tried.&rdquo;</p>
+        <cite><b>Titus D.</b>, App Store</cite>
       </blockquote>
       <blockquote class="testimonial reveal">
-        <p>&ldquo;Best tool to make me stop &amp; think: do I really want to watch this &mdash; what for? More productive. Thankful.&rdquo;</p>
-        <cite>Google Play review</cite>
+        <p>&ldquo;I love this app! What a great way to slow down my less-productive urges in a way that provides just enough friction to subtly influence my behavior, but not so much that I don’t want the controls in the first place. Brilliantly done and very professional look and feel.&rdquo;</p>
+        <cite><b>Cherié W.</b>, Google Play</cite>
       </blockquote>
       <blockquote class="testimonial reveal">
-        <p>&ldquo;St. George woman creates app to curb endless scrolling&rdquo;</p>
-        <cite><a href="https://www.stgeorgeutah.com/news/please-inconvenience-me-st-george-woman-creates-app-to-curb-endless-scrolling/article_3aae06a9-948a-457e-8456-8ebf260e25c0.html" target="_blank" rel="noopener">St. George News</a>, September 2026</cite>
+        <p>&ldquo;It will provide a gentle ‘inconvenience’ that may motivate you to put the phone down and do something else. Also like the fact that no info or data is collected via this app.&rdquo;</p>
+        <cite><b>Alex M.</b>, Google Play</cite>
       </blockquote>
     </div>
+
   </section>
 
   <!-- CTA -->
   <section id="install" class="cta-banner reveal">
-    <h2>The inconvenience is the point.</h2>
-    <p style="font-size: 1.2rem;">No ads. No tracking. No subscriptions.</p>
-    <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-      <div class="coming-soon-wrap">
-        <a href="https://play.google.com/store/apps/details?id=com.pleaseinconvenienceme.pim" class="store-btn">
-          <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-            <path d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.6 3,21.09 3,20.5" fill="#00B0FF"/>
-            <path d="M6.05,2.66L16.81,8.88L14.54,11.15L6.05,2.66Z" fill="#00C853"/>
-            <path d="M20.16,10.81C20.5,11.08 20.75,11.5 20.75,12C20.75,12.5 20.5,12.92 20.16,13.19L17.89,14.5L15.39,12L17.89,9.5L20.16,10.81" fill="#FFD400"/>
-            <path d="M16.81,15.12L6.05,21.34L14.54,12.85L16.81,15.12Z" fill="#FF3D00"/>
-          </svg>
-          <div class="store-btn-text">
-            <span class="sub">Get it on</span>
-            <span class="main">Google Play</span>
-          </div>
-        </a>
+    <div class="cta-grid">
+      <div class="cta-text">
+        <p class="cta-lead">The inconvenience is the point.</p>
+        <h2>Try PIM free for 7 days</h2>
+        <p class="cta-price">Then $14.99 once. No ads. No tracking. No subscriptions.</p>
+        <div class="cta-btns"><div class="coming-soon-wrap">
+          <a href="https://play.google.com/store/apps/details?id=com.pleaseinconvenienceme.pim" class="store-btn">
+            <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.6 3,21.09 3,20.5" fill="#00B0FF"/>
+              <path d="M6.05,2.66L16.81,8.88L14.54,11.15L6.05,2.66Z" fill="#00C853"/>
+              <path d="M20.16,10.81C20.5,11.08 20.75,11.5 20.75,12C20.75,12.5 20.5,12.92 20.16,13.19L17.89,14.5L15.39,12L17.89,9.5L20.16,10.81" fill="#FFD400"/>
+              <path d="M16.81,15.12L6.05,21.34L14.54,12.85L16.81,15.12Z" fill="#FF3D00"/>
+            </svg>
+            <div class="store-btn-text">
+              <span class="sub">Get it on</span>
+              <span class="main">Google Play</span>
+
+            </div>
+          </a>
+        </div>
+        <div class="coming-soon-wrap">
+          <a href="https://apps.apple.com/us/app/pim-please-inconvenience-me/id6761953470" class="store-btn apple">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            <div class="store-btn-text">
+              <span class="sub">Download on the</span>
+              <span class="main">App Store</span>
+            </div>
+          </a>
+        </div></div>
+        <p class="apk-note">Get the <a href="/opensource.html">open source APK</a></p>
       </div>
-      <div class="coming-soon-wrap">
-        <a href="https://apps.apple.com/us/app/pim-please-inconvenience-me/id6761953470" class="store-btn apple">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-          <div class="store-btn-text">
-            <span class="sub">Download on the</span>
-            <span class="main">App Store</span>
-          </div>
-        </a>
+      <div class="cta-qr">
+        <svg shape-rendering="crispEdges" viewBox="0 0 33 33" class="qr qr-cta" role="img" aria-label="QR code that opens PIM in your phone's app store" xmlns="http://www.w3.org/2000/svg" width="160" height="160"><path fill="#fff" d="M0 0h33v33h-33z"/><path class="qrline" stroke="#0f2027" d="M2 2.5h7m7 0h1m1 0h5m1 0h7m-29 1h1m5 0h1m3 0h1m3 0h3m1 0h1m3 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m1 0h2m1 0h1m3 0h2m2 0h2m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h5m2 0h1m1 0h1m1 0h1m2 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h1m3 0h1m3 0h1m1 0h3m1 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m1 0h2m5 0h2m3 0h1m1 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-21 1h1m1 0h1m1 0h1m3 0h1m3 0h1m-21 1h1m1 0h5m8 0h1m1 0h1m4 0h5m-27 1h1m1 0h3m2 0h4m2 0h1m2 0h5m1 0h3m3 0h1m-29 1h1m1 0h1m1 0h1m1 0h2m4 0h6m3 0h1m1 0h2m-24 1h1m2 0h1m2 0h2m2 0h1m1 0h1m2 0h1m1 0h3m1 0h1m1 0h2m1 0h1m-26 1h1m3 0h1m1 0h5m1 0h1m2 0h1m2 0h1m4 0h2m-27 1h2m1 0h1m1 0h1m1 0h6m5 0h7m3 0h1m-23 1h2m1 0h2m4 0h4m4 0h4m-25 1h1m2 0h1m2 0h2m1 0h2m1 0h3m2 0h2m2 0h2m2 0h1m-27 1h1m1 0h2m1 0h2m1 0h3m5 0h1m1 0h1m5 0h2m-27 1h1m2 0h1m3 0h3m2 0h3m1 0h1m1 0h7m1 0h1m1 0h1m-29 1h1m1 0h2m1 0h3m1 0h2m1 0h5m3 0h3m1 0h1m1 0h1m-27 1h1m6 0h1m1 0h2m1 0h2m2 0h1m2 0h2m2 0h1m3 0h1m-28 1h1m1 0h1m1 0h1m1 0h2m1 0h1m1 0h2m1 0h1m2 0h1m1 0h6m1 0h3m-21 1h3m5 0h3m1 0h1m3 0h5m-29 1h7m2 0h3m3 0h2m2 0h2m1 0h1m1 0h3m-27 1h1m5 0h1m1 0h1m1 0h2m2 0h1m4 0h2m3 0h1m-25 1h1m1 0h3m1 0h1m1 0h1m1 0h3m2 0h1m1 0h1m2 0h5m1 0h1m-27 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h3m4 0h4m-29 1h1m1 0h3m1 0h1m1 0h1m3 0h2m1 0h1m5 0h7m-28 1h1m5 0h1m2 0h1m1 0h2m1 0h1m1 0h1m3 0h1m1 0h1m1 0h2m1 0h1m-28 1h7m1 0h3m1 0h2m3 0h3m1 0h2m1 0h3"/></svg>
+        <p>Scan with your phone</p>
       </div>
     </div>
-    <p class="apk-note">Get the <a href="/opensource.html">open source APK</a></p>
   </section>
 
   <!-- FOOTER -->
@@ -763,6 +969,8 @@
           <p class="footer-head">Connect</p>
           <a href="/press.html">Featured in</a>
           <a href="/support.html">Support PIM</a>
+          <a href="/privacy.html">Privacy</a>
+          <a href="/contact.html">Contact</a>
           <a href="mailto:hello@pleaseinconvenienceme.com">hello@pleaseinconvenienceme.com</a>
         </div>
       </div>
@@ -772,6 +980,39 @@
       </div>
     </div>
   </footer>
+
+  <dialog class="dl" id="download" aria-labelledby="dl-h">
+    <button type="button" class="dl-close" aria-label="Close">&times;</button>
+    <h2 id="dl-h">Download PIM</h2>
+    <p class="dl-sub">Scan the QR code with your phone.</p>
+    <div class="dl-box">
+      <div class="dl-qr"><svg shape-rendering="crispEdges" viewBox="0 0 33 33" class="qr" role="img" aria-label="QR code that opens PIM in your phone's app store" xmlns="http://www.w3.org/2000/svg" width="160" height="160"><path fill="#fff" d="M0 0h33v33h-33z"/><path class="qrline" stroke="#0f2027" d="M2 2.5h7m7 0h1m1 0h5m1 0h7m-29 1h1m5 0h1m3 0h1m3 0h3m1 0h1m3 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m1 0h2m1 0h1m3 0h2m2 0h2m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h5m2 0h1m1 0h1m1 0h1m2 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h1m3 0h1m3 0h1m1 0h3m1 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m1 0h2m5 0h2m3 0h1m1 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-21 1h1m1 0h1m1 0h1m3 0h1m3 0h1m-21 1h1m1 0h5m8 0h1m1 0h1m4 0h5m-27 1h1m1 0h3m2 0h4m2 0h1m2 0h5m1 0h3m3 0h1m-29 1h1m1 0h1m1 0h1m1 0h2m4 0h6m3 0h1m1 0h2m-24 1h1m2 0h1m2 0h2m2 0h1m1 0h1m2 0h1m1 0h3m1 0h1m1 0h2m1 0h1m-26 1h1m3 0h1m1 0h5m1 0h1m2 0h1m2 0h1m4 0h2m-27 1h2m1 0h1m1 0h1m1 0h6m5 0h7m3 0h1m-23 1h2m1 0h2m4 0h4m4 0h4m-25 1h1m2 0h1m2 0h2m1 0h2m1 0h3m2 0h2m2 0h2m2 0h1m-27 1h1m1 0h2m1 0h2m1 0h3m5 0h1m1 0h1m5 0h2m-27 1h1m2 0h1m3 0h3m2 0h3m1 0h1m1 0h7m1 0h1m1 0h1m-29 1h1m1 0h2m1 0h3m1 0h2m1 0h5m3 0h3m1 0h1m1 0h1m-27 1h1m6 0h1m1 0h2m1 0h2m2 0h1m2 0h2m2 0h1m3 0h1m-28 1h1m1 0h1m1 0h1m1 0h2m1 0h1m1 0h2m1 0h1m2 0h1m1 0h6m1 0h3m-21 1h3m5 0h3m1 0h1m3 0h5m-29 1h7m2 0h3m3 0h2m2 0h2m1 0h1m1 0h3m-27 1h1m5 0h1m1 0h1m1 0h2m2 0h1m4 0h2m3 0h1m-25 1h1m1 0h3m1 0h1m1 0h1m1 0h3m2 0h1m1 0h1m2 0h5m1 0h1m-27 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h3m4 0h4m-29 1h1m1 0h3m1 0h1m1 0h1m3 0h2m1 0h1m5 0h7m-28 1h1m5 0h1m2 0h1m1 0h2m1 0h1m1 0h1m3 0h1m1 0h1m1 0h2m1 0h1m-28 1h7m1 0h3m1 0h2m3 0h3m1 0h2m1 0h3"/></svg></div>
+      <div class="dl-stores"><div class="coming-soon-wrap">
+          <a href="https://play.google.com/store/apps/details?id=com.pleaseinconvenienceme.pim" class="store-btn">
+            <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.6 3,21.09 3,20.5" fill="#00B0FF"/>
+              <path d="M6.05,2.66L16.81,8.88L14.54,11.15L6.05,2.66Z" fill="#00C853"/>
+              <path d="M20.16,10.81C20.5,11.08 20.75,11.5 20.75,12C20.75,12.5 20.5,12.92 20.16,13.19L17.89,14.5L15.39,12L17.89,9.5L20.16,10.81" fill="#FFD400"/>
+              <path d="M16.81,15.12L6.05,21.34L14.54,12.85L16.81,15.12Z" fill="#FF3D00"/>
+            </svg>
+            <div class="store-btn-text">
+              <span class="sub">Get it on</span>
+              <span class="main">Google Play</span>
+
+            </div>
+          </a>
+        </div>
+        <div class="coming-soon-wrap">
+          <a href="https://apps.apple.com/us/app/pim-please-inconvenience-me/id6761953470" class="store-btn apple">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            <div class="store-btn-text">
+              <span class="sub">Download on the</span>
+              <span class="main">App Store</span>
+            </div>
+          </a>
+        </div></div>
+    </div>
+  </dialog>
 
   <div class="lightbox" id="lightbox">
     <button class="lightbox-close" id="lb-close">&times;</button>
@@ -796,6 +1037,53 @@
     // Privacy policy moved to its own page; keep old #privacy links working
     if (window.location.hash === '#privacy') {
       window.location.replace('/privacy.html');
+    }
+
+
+    // Screenshot strip: arrows, dots, keys
+    {
+      const g=document.getElementById('gallery');
+      const slides=[...g.querySelectorAll('.slide')];
+      const dotsEl=[...document.querySelectorAll('.dot')];
+      const prev=document.querySelector('.car-btn.prev'), next=document.querySelector('.car-btn.next');
+      const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const go=i=>{i=Math.max(0,Math.min(slides.length-1,i));g.scrollTo({left:slides[i].offsetLeft-slides[0].offsetLeft,behavior:reduce?'auto':'smooth'});};
+      const cur=()=>{let b=0,d=1e9;slides.forEach((sl,i)=>{const x=Math.abs(sl.offsetLeft-slides[0].offsetLeft-g.scrollLeft);if(x<d){d=x;b=i;}});return b;};
+      const seen=()=>{const gr=g.getBoundingClientRect();return slides.map(sl=>{const r=sl.getBoundingClientRect();return r.left>=gr.left-2&&r.right<=gr.right+2;});};
+      const sync=()=>{const v=seen();const first=v.indexOf(true);dotsEl.forEach((d,i)=>{d.classList.toggle('seen',v[i]);d.setAttribute('aria-current',i===first?'true':'false');});
+        prev.disabled=g.scrollLeft<10;next.disabled=g.scrollLeft+g.clientWidth>=g.scrollWidth-10;};
+      prev.addEventListener('click',()=>go(cur()-1));
+      next.addEventListener('click',()=>go(cur()+1));
+      // a dot brings its screenshot fully into view
+      const reveal=i=>{const base=slides[0].offsetLeft, max=g.scrollWidth-g.clientWidth;
+        const left=slides[i].offsetLeft-base, right=left+slides[i].offsetWidth;
+        if(left<g.scrollLeft) return go(i);
+        if(right>g.scrollLeft+g.clientWidth){const need=right-g.clientWidth;let j=slides.findIndex(sl=>sl.offsetLeft-base>=need-1);
+          g.scrollTo({left:j<0?max:Math.min(slides[j].offsetLeft-base,max),behavior:reduce?'auto':'smooth'});}};
+      dotsEl.forEach((d,i)=>d.addEventListener('click',()=>reveal(i)));
+      g.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(cur()+1);}if(e.key==='ArrowLeft'){e.preventDefault();go(cur()-1);}});
+      let t;g.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(sync,60);});
+      addEventListener('resize',sync);sync();
+    }
+    // close phone menu after a pick
+    document.querySelectorAll('.menu-panel a').forEach(a=>a.addEventListener('click',()=>a.closest('details').open=false));
+
+
+    // Try free: phones go straight to their store; computers scroll to the buttons and highlight them
+    {
+      const t=document.querySelector('.site-nav .try');
+      const ua=navigator.userAgent;
+      const ios=/iPhone|iPad|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+      const android=/Android/.test(ua);
+      if(ios) t.href='https://apps.apple.com/us/app/pim-please-inconvenience-me/id6761953470';
+      else if(android) t.href='https://play.google.com/store/apps/details?id=com.pleaseinconvenienceme.pim';
+      else {
+        const d=document.getElementById('download');
+        t.addEventListener('click',e=>{ if(typeof d.showModal!=='function') return; e.preventDefault(); d.showModal(); });
+        d.querySelector('.dl-close').addEventListener('click',()=>d.close());
+        d.addEventListener('click',e=>{ if(e.target===d) d.close(); });
+        d.addEventListener('close',()=>t.focus());
+      }
     }
 
     // Lightbox
