@@ -45,4 +45,4 @@ This is the idea behind PIM, which stands for Please Inconvenience Me. You choos
 
 The apps are still there. They’re just inconvenient again. There’s friction, before you can open them.
 
-If you want to try it, PIM is on [Google Play](https://play.google.com/store/apps/details?id=com.pleaseinconvenienceme.pim) and the [App Store](https://apps.apple.com/us/app/pim-please-inconvenience-me/id6761953470), free for 7 days, and then a one-time purchase, no subscriptions. There’s also a [free, open source version](/opensource.html) for Android. And if you want to know how it started, read [Why PIM?](/blog/why-pim/)
+If you want to try it, PIM is on [Google Play](https://play.google.com/store/apps/details?id=com.pleaseinconvenienceme.pim){:target="_blank" rel="noopener"} and the [App Store](https://apps.apple.com/us/app/pim-please-inconvenience-me/id6761953470){:target="_blank" rel="noopener"}, free for 7 days, and then a one-time purchase, no subscriptions. There’s also a [free, open source version](/opensource.html) for Android. And if you want to know how it started, read [Why PIM?](/blog/why-pim/)

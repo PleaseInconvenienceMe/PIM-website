@@ -48,6 +48,6 @@ So with Opal, I sat and watched. With PIM, you have to do something, something i
 
 **Choose PIM** if you want a straightforward screen time app to limit your addictive apps, and you don’t want to spend hours and do lots of research to figure it out. And if you don’t want yet another subscription, go with PIM.
 
-You can try PIM on [Google Play](https://play.google.com/store/apps/details?id=com.pleaseinconvenienceme.pim) or the [App Store](https://apps.apple.com/us/app/pim-please-inconvenience-me/id6761953470), free for 7 days, and then a one-time purchase, no subscriptions. There’s also a [free, open source version](/opensource.html) for Android.
+You can try PIM on [Google Play](https://play.google.com/store/apps/details?id=com.pleaseinconvenienceme.pim){:target="_blank" rel="noopener"} or the [App Store](https://apps.apple.com/us/app/pim-please-inconvenience-me/id6761953470){:target="_blank" rel="noopener"}, free for 7 days, and then a one-time purchase, no subscriptions. There’s also a [free, open source version](/opensource.html) for Android.
 
 (Opal’s features and prices updated December 2026.)

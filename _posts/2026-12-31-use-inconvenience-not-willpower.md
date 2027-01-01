@@ -27,4 +27,4 @@ I made PIM (Please Inconvenience Me) to be the “top shelf” for your phone. Y
 
 Happy New Year!
 
-*You can try PIM on [Google Play](https://play.google.com/store/apps/details?id=com.pleaseinconvenienceme.pim) or the [App Store](https://apps.apple.com/us/app/pim-please-inconvenience-me/id6761953470), free for 7 days, and then a one-time purchase, no subscriptions. There’s also a [free, open source version](/opensource.html) for Android.*
+*You can try PIM on [Google Play](https://play.google.com/store/apps/details?id=com.pleaseinconvenienceme.pim){:target="_blank" rel="noopener"} or the [App Store](https://apps.apple.com/us/app/pim-please-inconvenience-me/id6761953470){:target="_blank" rel="noopener"}, free for 7 days, and then a one-time purchase, no subscriptions. There’s also a [free, open source version](/opensource.html) for Android.*

@@ -36,6 +36,6 @@ AppBlock is one of the most popular app blockers for Android, with over 10 milli
 
 **Choose PIM** if you want to get started quickly, and don’t need rewards, badges, streaks, or challenges. Which you don’t. What you do need is a forceful reminder that you wanted to use Instagram less — something you can’t just click past, but an actual speed bump that you can customize.
 
-You can try PIM on [Google Play](https://play.google.com/store/apps/details?id=com.pleaseinconvenienceme.pim) or the [App Store](https://apps.apple.com/us/app/pim-please-inconvenience-me/id6761953470), free for 7 days, and then a one-time purchase, no subscriptions. There’s also a [free, open source version](/opensource.html) for Android.
+You can try PIM on [Google Play](https://play.google.com/store/apps/details?id=com.pleaseinconvenienceme.pim){:target="_blank" rel="noopener"} or the [App Store](https://apps.apple.com/us/app/pim-please-inconvenience-me/id6761953470){:target="_blank" rel="noopener"}, free for 7 days, and then a one-time purchase, no subscriptions. There’s also a [free, open source version](/opensource.html) for Android.
 
 (AppBlock’s features and prices updated December 2026.)
