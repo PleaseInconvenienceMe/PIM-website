@@ -21,51 +21,20 @@
   <link rel="alternate" type="application/atom+xml" title="Please Inconvenience Me Blog" href="/blog/feed.xml" />
   <link rel="icon" type="image/png" href="/favicon.png" />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Inter:wght@300;400;500;600;700&family=Josefin+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/site.css" />
   <link rel="stylesheet" href="/blog/blog.css" />
   <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "35da5de91ae241a180ee8f3052ffc3c9"}'></script><!-- End Cloudflare Web Analytics -->
 </head>
 <body>
 
-  <!-- HEADER -->
-  <header class="page-header">
-    <a href="/" class="page-logo">
-      <img src="/favicon.png" alt="" class="page-logo-img" />
-      <span class="page-logo-text">PIM</span>
-    </a>
-    {% unless page.hide_get_app %}<a href="/#install" class="page-cta">Get the App</a>{% endunless %}
-  </header>
+  {% include site-header.html %}
 
 {{ content }}
 
-  <!-- FOOTER -->
-  <footer>
-    <div class="footer-inner">
-      <div class="footer-cols">
-        <div>
-          <p class="footer-head">About</p>
-          <a href="/">Home</a>
-          <a href="/blog/why-pim/">Why PIM?</a>
-          <a href="/blog/">Blog</a>
-        </div>
-        <div>
-          <p class="footer-head">Apps</p>
-          <a href="https://play.google.com/store/apps/details?id=com.pleaseinconvenienceme.pim" target="_blank" rel="noopener">PIM for Android</a>
-          <a href="https://apps.apple.com/us/app/pim-please-inconvenience-me/id6761953470" target="_blank" rel="noopener">PIM for iPhone</a>
-          <a href="/opensource.html">Open source version</a>
-        </div>
-        <div>
-          <p class="footer-head">Connect</p>
-          <a href="/press.html">Featured in</a>
-          <a href="/support.html">Support PIM</a>
-          <a href="mailto:Hello@PleaseInconvenienceMe.com" target="_blank" rel="noopener">Hello@PleaseInconvenienceMe.com</a>
-        </div>
-      </div>
-      <div class="footer-end">
-        <span class="footer-logo">PIM</span>
-        <span>&copy; 2026 Please Inconvenience Me</span>
-      </div>
-    </div>
-  </footer>
+  {% include site-footer.html %}
+
+  {% include download-dialog.html %}
+  <script src="/assets/site.js"></script>
 
 </body>
 </html>

@@ -1,3 +1,7 @@
+---
+permalink: /support.html
+# Header, footer and download pop-up come from _includes; shared styles from /assets/site.css
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -21,6 +25,7 @@
   <meta name="twitter:image" content="https://pleaseinconvenienceme.com/og-image.png" />
   <link rel="icon" type="image/png" href="favicon.png" />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Inter:wght@300;400;500;600;700&family=Josefin+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/site.css" />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -41,24 +46,6 @@
       min-height: 100vh;
       display: flex;
       flex-direction: column;
-    }
-
-    nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 18px 48px;
-      background: rgba(255,255,255,0.85);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid rgba(26,110,142,0.1);
-    }
-
-    .nav-logo {
-      font-weight: 700;
-      font-size: 1.2rem;
-      color: var(--primary);
-      letter-spacing: 0.1em;
-      text-decoration: none;
     }
 
     main {
@@ -109,31 +96,12 @@
       transition: background 0.2s, transform 0.2s;
     }
     .coffee-btn:hover { background: var(--primary-dark); transform: translateY(-2px); }
-
-    footer { background: var(--text); color: rgba(255,255,255,0.7); padding: 52px 40px 28px; }
-    footer a { display: block; color: rgba(255,255,255,0.88); text-decoration: none;
-               font-size: 0.98rem; line-height: 1.3; margin-bottom: 13px; overflow-wrap: anywhere; }
-    footer a:hover { color: white; }
-    .footer-inner { max-width: 1000px; margin: 0 auto; text-align: left; }
-    .footer-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
-    .footer-head { font-size: 0.9rem; font-weight: 600; color: #7fc4de; margin-bottom: 16px; }
-    .footer-end { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-top: 24px;
-                  padding-top: 22px; border-top: 1px solid rgba(255,255,255,0.14); font-size: 0.8rem; }
-    .footer-logo { font-family: 'Josefin Sans', sans-serif; font-weight: 700; font-size: 1.35rem;
-                   letter-spacing: 0.08em; color: white; }
-    @media (max-width: 600px) {
-      footer { padding: 40px 24px 24px; }
-      .footer-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .footer-cols > div:last-child { grid-column: 1 / -1; }
-    }
   </style>
   <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "35da5de91ae241a180ee8f3052ffc3c9"}'></script><!-- End Cloudflare Web Analytics -->
 </head>
 <body>
 
-  <nav>
-    <a href="/" class="nav-logo">PIM</a>
-  </nav>
+  {% include site-header.html %}
 
   <main>
     <div class="content">
@@ -145,34 +113,10 @@
     </div>
   </main>
 
-  <footer>
-    <div class="footer-inner">
-      <div class="footer-cols">
-        <div>
-          <p class="footer-head">About</p>
-          <a href="/">Home</a>
-          <a href="/blog/why-pim/">Why PIM?</a>
-          <a href="/blog/">Blog</a>
-        </div>
-        <div>
-          <p class="footer-head">Apps</p>
-          <a href="https://play.google.com/store/apps/details?id=com.pleaseinconvenienceme.pim" target="_blank" rel="noopener">PIM for Android</a>
-          <a href="https://apps.apple.com/us/app/pim-please-inconvenience-me/id6761953470" target="_blank" rel="noopener">PIM for iPhone</a>
-          <a href="/opensource.html">Open source version</a>
-        </div>
-        <div>
-          <p class="footer-head">Connect</p>
-          <a href="/press.html">Featured in</a>
-          <a href="/support.html">Support PIM</a>
-          <a href="mailto:Hello@PleaseInconvenienceMe.com" target="_blank" rel="noopener">Hello@PleaseInconvenienceMe.com</a>
-        </div>
-      </div>
-      <div class="footer-end">
-        <span class="footer-logo">PIM</span>
-        <span>&copy; 2026 Please Inconvenience Me</span>
-      </div>
-    </div>
-  </footer>
+  {% include site-footer.html %}
+
+  {% include download-dialog.html %}
+  <script src="/assets/site.js"></script>
 
 </body>
 </html>

@@ -1,0 +1,17 @@
+<div class="site-top{% unless include.home %} bar{% endunless %}">
+  <header class="site-nav">
+    <a class="logo" href="/" aria-label="PIM home"><img src="/assets/home/favicon-96w.webp" width="36" height="36" alt="" /><span>PIM</span></a>
+    <nav class="links" aria-label="Main">
+      <a href="{% if include.home %}#how{% else %}/#how{% endif %}">How it works</a>
+      <a href="/blog/">Blog</a>
+    </nav>
+    <a class="try" href="{% if include.home %}#get{% else %}/get/{% endif %}">Try free for 7 days</a>
+    <details class="menu">
+      <summary aria-label="Menu"><span></span><span></span><span></span></summary>
+      <div class="menu-panel">
+        <a href="{% if include.home %}#how{% else %}/#how{% endif %}">How it works</a>
+        <a href="/blog/">Blog</a>
+        </div>
+    </details>
+  </header>
+</div>
